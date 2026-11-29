@@ -677,7 +677,7 @@
           el("li", { class: "topic-card" }, [
             el("h3", { class: "topic-title" }, [el("span", { text: t.name }), items.length || !t.links ? el("span", { class: "topic-count", text: items.length + " 件" }) : null]),
             el("p", { class: "topic-desc", html: highlight(t.desc, terms) }),
-            t.figure ? renderFigure(t.figure) : null,
+            t.figure ? renderFigure(t.figure, tab) : null,
             t.table ? renderRateTable(t.table) : null,
           ].concat((t.tables || []).map(renderRateTable), [
             t.note ? el("p", { class: "rate-note", text: t.note }) : null,
@@ -731,7 +731,7 @@
     //   flow  : 番号付きの手順を矢印でつなぐ
     //   calc  : 「＋」「－」「×」「＝」で項目をつなぐ計算式
     //   split : 全体を割合どおりの帯に分け、それぞれの金額と結果を示す
-    function renderFigure(fg) {
+    function renderFigure(fg, tab) {
       var box;
       if (fg.type === "flow") {
         box = el("div", { class: "fig fig-flow-box" }, [
@@ -779,6 +779,8 @@
       } else {
         return null;
       }
+      // タブの色で描く（相続税はオレンジ、贈与税は緑など）
+      if (tab) box.classList.add("fig-" + tab);
       return box;
     }
 
