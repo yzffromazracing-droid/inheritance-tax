@@ -41,6 +41,7 @@
   var ARTICLES_BY_ID = {};
   var BY_URL = {};
   var BY_NUM = {};
+  var BY_LAW = {}; // { "hou|15_2": 相続税法第15条の2 }
   var BUNRUI = {}; // { タブ: { 区分key: 区分 } }
   var TAB_LABEL = {}; // { タブ: 表示名 }
   var CLASS_ORDER = {}; // { タブ: [区分key, …] }
@@ -296,6 +297,133 @@
   ];
   var REF_RE = /(相基通|相続税法基本通達|評基通|財産評価基本通達|措通|措置法通達)\s*([0-9０-９][0-9０-９のー－\-・共]*[0-9０-９])/g;
 
+  // 本文中の条文番号（「法第15条」「相続税法第19条の2」「第十五条」など）。前置きの法令名でどの法令の条かを決める
+  var LAW_REF_RE = /(相続税法施行規則|相続税法施行令|相続税法|施行規則|施行令|規則|法|令)?第([0-9０-９]+|[〇一二三四五六七八九十百千]+)条((?:の(?:[0-9０-９]+|[〇一二三四五六七八九十百千]+))*)/g;
+  var LAW_PREFIX = { 相続税法施行規則: "ki", 相続税法施行令: "rei", 相続税法: "hou", 施行規則: "ki", 規則: "ki", 施行令: "rei", 令: "rei", 法: "hou" };
+  // 「法」「令」「規則」を相続税法・施行令・施行規則の略として読む資料（相続税法基本通達は前文でそう定めている）
+  var SHORT_PREFIX_OK = { hou: true, rei: true, ki: true, kihon: true };
+  var KANJI_DIGIT = { "〇": 0, 一: 1, 二: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9 };
+
+  // 「十五」→15、「百二十一」→121、「１５」→15
+  function toNumber(s) {
+    s = s.replace(/[０-９]/g, function (c) {
+      return String.fromCharCode(c.charCodeAt(0) - 0xfee0);
+    });
+    if (/^[0-9]+$/.test(s)) return parseInt(s, 10);
+    var total = 0;
+    var cur = 0;
+    for (var i = 0; i < s.length; i++) {
+      var c = s[i];
+      var unit = { 十: 10, 百: 100, 千: 1000 }[c];
+      if (unit) {
+        total += (cur || 1) * unit;
+        cur = 0;
+      } else {
+        cur = cur * 10 + KANJI_DIGIT[c];
+      }
+    }
+    return total + cur;
+  }
+
+  // 他の法令名の一部（「民法第」「所得税法第」「附則第」「政令第」など）なら前の文字は漢字・カタカナ
+  function partOfOtherName(ch) {
+    return !!ch && /[\u4e00-\u9fff々ァ-ヶー]/.test(ch);
+  }
+
+  // 国税庁の記事の略記（「相法15、16」「相法11～20の2」「相令5の7」「相規1の2」）
+  var ABBR_RE = /(相法|相令|相規)\s*([0-9０-９]+(?:の[0-9０-９]+)*)([①-⑳]*)((?:\s*[、,～~]\s*[0-9０-９]+(?:の[0-9０-９]+)*[①-⑳]*)*)/g;
+  var ABBR_KIND = { 相法: "hou", 相令: "rei", 相規: "ki" };
+  var NAME_END_RE = /(相続税法施行規則|相続税法施行令|相続税法|施行規則|施行令|規則|法|令)$/;
+
+  // 「19の2」→"19_2"
+  function abbrNum(s) {
+    return s.split("の").map(toNumber).join("_");
+  }
+
+  function lawNum(no, rest) {
+    return [toNumber(no)].concat(rest ? rest.split("の").slice(1).map(toNumber) : []).join("_");
+  }
+
+  // 条文番号の前の法令名からどの法令の条かを決める（決められなければ ""）
+  //   name   : 番号の直前の法令名（「法」「相続税法」など。なければ ""）
+  //   before : 法令名（なければ番号）の直前の文字列
+  function lawKindOf(name, before, a) {
+    var ch = before.slice(-1);
+    // 「相続税法（昭和二十五年法律第七十三号。以下「法」という。）第一条の二」のように、名前と番号の間に括弧書きがある
+    if (!name && (ch === "）" || ch === ")")) {
+      var depth = 0;
+      for (var i = before.length - 1; i >= 0; i--) {
+        var c = before[i];
+        if (c === "）" || c === ")") depth++;
+        else if (c === "（" || c === "(") depth--;
+        if (depth === 0) {
+          var m = before.slice(0, i).match(NAME_END_RE);
+          return m ? lawKindOf(m[1], before.slice(0, i - m[1].length), a) : "";
+        }
+      }
+      return "";
+    }
+    if (/^相続税法/.test(name)) return LAW_PREFIX[name];
+    if (name) return SHORT_PREFIX_OK[a.type] && !partOfOtherName(ch) ? LAW_PREFIX[name] : "";
+    // 法令の本文の「第十五条」は同じ法令の条
+    return LAW[a.type] && !partOfOtherName(ch) ? a.type : "";
+  }
+
+  // 本文の条文番号を、法令タブの条へのリンクにする（a は表示中の項目）
+  function linkLawRefs(box, a) {
+    var walker = document.createTreeWalker(box, NodeFilter.SHOW_TEXT);
+    var nodes = [];
+    while (walker.nextNode()) {
+      var n = walker.currentNode;
+      if (/第[0-9０-９〇一二三四五六七八九十百千]+条|相法|相令|相規/.test(n.nodeValue) && !n.parentNode.closest("a")) nodes.push(n);
+    }
+    nodes.forEach(function (node) {
+      var s = node.nodeValue;
+      var refs = []; // { start, end, target }
+      var m;
+      LAW_REF_RE.lastIndex = 0;
+      while ((m = LAW_REF_RE.exec(s))) {
+        var name = m[1] || "";
+        var kind = lawKindOf(name, s.slice(0, m.index), a);
+        var target = kind && BY_LAW[kind + "|" + lawNum(m[2], m[3])];
+        if (target && target !== a) refs.push({ start: m.index, end: m.index + m[0].length, target: target });
+      }
+      ABBR_RE.lastIndex = 0;
+      while ((m = ABBR_RE.exec(s))) {
+        var abbrKind = ABBR_KIND[m[1]];
+        var first = BY_LAW[abbrKind + "|" + abbrNum(m[2])];
+        var head = m[0].match(/^(相法|相令|相規)\s*/)[0].length;
+        if (first && first !== a) refs.push({ start: m.index, end: m.index + head + m[2].length, target: first });
+        // 「、16」「～20の2」のように続く番号も同じ法令の条
+        var pos = m.index + head + m[2].length + m[3].length;
+        var re = /(\s*[、,～~]\s*)([0-9０-９]+(?:の[0-9０-９]+)*)([①-⑳]*)/y;
+        re.lastIndex = pos;
+        var c;
+        while ((c = re.exec(s)) && c.index < m.index + m[0].length) {
+          var t = BY_LAW[abbrKind + "|" + abbrNum(c[2])];
+          var st = c.index + c[1].length;
+          if (t && t !== a) refs.push({ start: st, end: st + c[2].length, target: t });
+        }
+      }
+      if (!refs.length) return;
+      refs.sort(function (x, y) {
+        return x.start - y.start;
+      });
+      var frag = document.createDocumentFragment();
+      var last = 0;
+      refs.forEach(function (r) {
+        if (r.start < last) return; // 重なりは先のものを使う
+        frag.appendChild(document.createTextNode(s.slice(last, r.start)));
+        var link = el("a", { href: r.target.url, text: s.slice(r.start, r.end) });
+        internalLink(link, r.target);
+        frag.appendChild(link);
+        last = r.end;
+      });
+      frag.appendChild(document.createTextNode(s.slice(last)));
+      node.parentNode.replaceChild(frag, node);
+    });
+  }
+
   function normNum(s) {
     return norm(s).replace(/[ー－]/g, "-").replace(/\s+/g, "");
   }
@@ -343,6 +471,7 @@
       frag.appendChild(document.createTextNode(s.slice(last)));
       node.parentNode.replaceChild(frag, node);
     });
+    linkLawRefs(box, a);
     highlightNode(box, terms);
     return box;
   }
@@ -1073,6 +1202,7 @@
       var page = a.url.split("#")[0];
       if (!BY_URL[page]) BY_URL[page] = a;
       if (TSUTATSU[a.type] && a.number) BY_NUM[a.type + "|" + normNum(a.number)] = a;
+      if (LAW[a.type]) BY_LAW[a.type + "|" + a.id.split("#")[1]] = a;
     });
 
     var fetched = data.generated.slice(0, 10);
