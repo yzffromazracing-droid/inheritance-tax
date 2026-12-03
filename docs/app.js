@@ -42,6 +42,7 @@
   var BY_URL = {};
   var BY_NUM = {};
   var BY_LAW = {}; // { "hou|15_2": 相続税法第15条の2 }
+  var LAW_SEQ = { hou: [], rei: [], ki: [] }; // 法令ごとの条の並び（前条・次条を引くため）
   var BUNRUI = {}; // { タブ: { 区分key: 区分 } }
   var TAB_LABEL = {}; // { タブ: 表示名 }
   var CLASS_ORDER = {}; // { タブ: [区分key, …] }
@@ -365,8 +366,8 @@
     }
     if (/^相続税法/.test(name)) return LAW_PREFIX[name];
     if (name) return SHORT_PREFIX_OK[a.type] && !partOfOtherName(ch) ? LAW_PREFIX[name] : "";
-    // 法令の本文の「第十五条」は同じ法令の条
-    return LAW[a.type] && !partOfOtherName(ch) ? a.type : "";
+    // 法令の本文の「第十五条」「以下第六十四条まで」は同じ法令の条
+    return LAW[a.type] && (!partOfOtherName(ch) || /以[下上]$/.test(before)) ? a.type : "";
   }
 
   // 本文の条文番号を、法令タブの条へのリンクにする（a は表示中の項目）
@@ -375,7 +376,7 @@
     var nodes = [];
     while (walker.nextNode()) {
       var n = walker.currentNode;
-      if (/第[0-9０-９〇一二三四五六七八九十百千]+条|相法|相令|相規/.test(n.nodeValue) && !n.parentNode.closest("a")) nodes.push(n);
+      if (/第[0-9０-９〇一二三四五六七八九十百千]+条|相法|相令|相規|前条|次条/.test(n.nodeValue) && !n.parentNode.closest("a")) nodes.push(n);
     }
     nodes.forEach(function (node) {
       var s = node.nodeValue;
@@ -403,6 +404,16 @@
           var t = BY_LAW[abbrKind + "|" + abbrNum(c[2])];
           var st = c.index + c[1].length;
           if (t && t !== a) refs.push({ start: st, end: st + c[2].length, target: t });
+        }
+      }
+      // 法令の本文の「前条」「次条」は、同じ法令の前後の条
+      if (LAW[a.type]) {
+        var RE_REL = /前条|次条/g;
+        var seq = LAW_SEQ[a.type];
+        var idx = seq.indexOf(a);
+        while ((m = RE_REL.exec(s))) {
+          var rel = seq[idx + (m[0] === "前条" ? -1 : 1)];
+          if (idx !== -1 && rel) refs.push({ start: m.index, end: m.index + 2, target: rel });
         }
       }
       if (!refs.length) return;
@@ -1202,7 +1213,10 @@
       var page = a.url.split("#")[0];
       if (!BY_URL[page]) BY_URL[page] = a;
       if (TSUTATSU[a.type] && a.number) BY_NUM[a.type + "|" + normNum(a.number)] = a;
-      if (LAW[a.type]) BY_LAW[a.type + "|" + a.id.split("#")[1]] = a;
+      if (LAW[a.type]) {
+        BY_LAW[a.type + "|" + a.id.split("#")[1]] = a;
+        LAW_SEQ[a.type].push(a);
+      }
     });
 
     var fetched = data.generated.slice(0, 10);
@@ -1281,8 +1295,9 @@
   }
 
   setupTabs();
+  // データは更新されることがあるので、毎回サーバーに新しいものがないか確かめる（変わっていなければキャッシュを使う）
   function getJSON(url) {
-    return fetch(url).then(function (res) {
+    return fetch(url, { cache: "no-cache" }).then(function (res) {
       if (!res.ok) throw new Error(res.status);
       return res.json();
     });
