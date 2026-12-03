@@ -24,6 +24,7 @@ from bs4 import BeautifulSoup, Comment, NavigableString, Tag
 
 import bunrui
 import changes
+import egov
 
 BASE = "https://www.nta.go.jp"
 
@@ -667,16 +668,22 @@ def main():
             continue
         merged[it["id"]] = it
     items = list(merged.values())
+
+    # --- 法令（e-Gov 法令API：相続税法・施行令・施行規則）。辞書の先頭に置く
+    print("法令（e-Gov）", file=sys.stderr)
+    law_items, law_info = egov.laws(Path(args.cache).parent / "egov")
+    items = law_items + items
+
     for it in items:
         it["tags"] = bunrui.classify(it)
-        del it["text"]  # 検索用の本文は画面側で html から作る
+        it.pop("text", None)  # 検索用の本文は画面側で html から作る
 
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     today = date.today().isoformat()
     data = {"generated": today, "count": len(items),
-            "sourceNote": "出典：国税庁ホームページ（https://www.nta.go.jp/）",
-            "bunrui": bunrui.export(), "items": items}
+            "sourceNote": "出典：国税庁ホームページ（https://www.nta.go.jp/）、e-Gov法令検索（https://laws.e-gov.go.jp/）",
+            "bunrui": bunrui.export(), "laws": law_info, "items": items}
 
     if args.only_if_changed and out.exists():
         prev = json.loads(out.read_text(encoding="utf-8"))

@@ -6,7 +6,10 @@ FIELDS = ("title", "number", "category", "url", "asof", "date", "dept", "html", 
 KIND_LABEL = {
     "kihon": "相続税法基本通達", "hyoka": "財産評価基本通達", "so": "措置法通達", "kobetsu": "個別通達",
     "ta": "タックスアンサー", "qa": "質疑応答事例", "bk": "文書回答事例",
+    "hou": "相続税法", "rei": "相続税法施行令", "ki": "相続税法施行規則",
 }
+# 法令の条は区分に割り当てなくても法令タブに出るので、「割り当てられなかった項目」には数えない
+LAW_KINDS = ("hou", "rei", "ki")
 
 
 def compare(old_items, new_items) -> dict:
@@ -54,7 +57,7 @@ def report(day, diff, total, bunrui_changed=False, limit=40) -> str:
             lines.append(f"- [{KIND_LABEL.get(i['kind'], i['kind'])}{no}] {i['title']}")
         if len(items) > limit:
             lines.append(f"- ほか {len(items) - limit} 件")
-    untagged = [i for i in diff["added"] if not i.get("tags")]
+    untagged = [i for i in diff["added"] if not i.get("tags") and i["kind"] not in LAW_KINDS]
     if untagged:
         lines += ["", f"## 区分に割り当てられなかった追加項目（{len(untagged)}件）",
                   "scraper/bunrui.py の規則に当てはまらず、通達タブ・国税庁の記事タブにだけ表示されます。"]

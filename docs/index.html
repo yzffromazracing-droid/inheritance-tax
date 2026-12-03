@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>相続税区分辞書</title>
   <meta name="claude:viewport-fit-sides" content="cover">
-  <meta name="description" content="相続税・贈与税・財産評価の通達・タックスアンサー・質疑応答事例・文書回答事例（国税庁ホームページ）をキーワードと区分で調べられる辞書">
+  <meta name="description" content="相続税・贈与税・財産評価の法令（相続税法・施行令・施行規則）・通達・タックスアンサー・質疑応答事例・文書回答事例をキーワードと区分で調べられる辞書">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,8 +16,9 @@
     </div>
     <nav class="tabs" role="tablist">
       <button class="tab is-active" role="tab" data-tab="dict" aria-selected="true">辞書</button>
-      <button class="tab" role="tab" data-tab="nta" aria-selected="false">国税庁の記事</button>
+      <button class="tab" role="tab" data-tab="law" aria-selected="false">法令</button>
       <button class="tab" role="tab" data-tab="tsu" aria-selected="false">通達</button>
+      <button class="tab" role="tab" data-tab="nta" aria-selected="false">国税庁の記事</button>
     </nav>
   </header>
 
@@ -43,7 +44,7 @@
       <details id="dict-updates" class="updates" hidden></details>
       <p id="dict-count" class="count"></p>
       <ul id="dict-results" class="results"></ul>
-      <p class="source">出典：国税庁ホームページ（相続税法基本通達・財産評価基本通達・措置法通達・個別通達・タックスアンサー・質疑応答事例・文書回答事例）　取得日：<span class="fetched"></span><br>収録しているすべての通達・記事をまとめて検索できます。スペース区切りで複数語を指定でき（すべてを含むものを表示）、「-語」で除外できます。検索語は本文にも一致します。ひらがな・カタカナの読み（例：れきねんかぜい）でも検索できます。テーマごとに整理した一覧は辞書タブの「相続税」「贈与税」「財産評価」で見られます。</p>
+      <p class="source">出典：e-Gov法令検索（相続税法・相続税法施行令・相続税法施行規則）、国税庁ホームページ（相続税法基本通達・財産評価基本通達・措置法通達・個別通達・タックスアンサー・質疑応答事例・文書回答事例）　取得日：<span class="fetched"></span><br>収録しているすべての法令・通達・記事をまとめて検索できます。スペース区切りで複数語を指定でき（すべてを含むものを表示）、「-語」で除外できます。検索語は本文にも一致します。ひらがな・カタカナの読み（例：れきねんかぜい）でも検索できます。テーマごとに整理した一覧は辞書タブの「相続税」「贈与税」「財産評価」で見られます。</p>
       </div>
 
     <!-- 事業承継（中小企業庁の情報と国税庁の事業承継税制） -->
@@ -107,48 +108,48 @@
       </div>
     </section>
 
-    <!-- 国税庁の記事 -->
-    <section id="tab-nta" class="panel" role="tabpanel" hidden>
-      <nav class="subtabs" role="tablist" aria-label="記事の種類">
-        <button class="subtab is-active" role="tab" data-sub="ta" aria-selected="true">タックスアンサー</button>
-        <button class="subtab" role="tab" data-sub="qa" aria-selected="false">質疑応答事例</button>
-        <button class="subtab" role="tab" data-sub="bk" aria-selected="false">文書回答事例</button>
+    <!-- 法令（e-Gov法令検索） -->
+    <section id="tab-law" class="panel" role="tabpanel" hidden>
+      <nav class="subtabs" role="tablist" aria-label="法令の種類">
+        <button class="subtab is-active" role="tab" data-sub="hou" aria-selected="true">相続税法</button>
+        <button class="subtab" role="tab" data-sub="rei" aria-selected="false">相続税法施行令</button>
+        <button class="subtab" role="tab" data-sub="ki" aria-selected="false">相続税法施行規則</button>
       </nav>
 
-      <div id="sub-ta" class="subpanel" role="tabpanel">
+      <div id="sub-hou" class="subpanel" role="tabpanel">
         <div class="search-box">
-          <input id="ta-q" type="search" placeholder="例：4124、死亡保険金、暦年課税、路線価" autocomplete="off" aria-label="タックスアンサーを検索">
+          <input id="hou-q" type="search" placeholder="例：第15条、15条、基礎控除、相続人の数、みなし取得" autocomplete="off" aria-label="相続税法を検索">
         </div>
         <div class="filters">
-          <select id="ta-category-filter" class="select" aria-label="分類で絞り込み"></select>
+          <select id="hou-category-filter" class="select" aria-label="章で絞り込み"></select>
         </div>
-        <p id="ta-count" class="count"></p>
-        <ul id="ta-results" class="results"></ul>
-        <p class="source">出典：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/code/index.htm#code04" target="_blank" rel="noopener">タックスアンサー（相続税・贈与税・財産の評価）</a>（国税庁ホームページ）　取得日：<span class="fetched"></span><br>記事を開くと全文を表示します。図は説明文と原文へのリンクで示しているため、図を含む記事や最新の内容は必ずリンク先の原文でご確認ください。</p>
+        <p id="hou-count" class="count"></p>
+        <ul id="hou-results" class="results"></ul>
+        <p class="source">出典：<a href="https://laws.e-gov.go.jp/law/325AC0000000073" target="_blank" rel="noopener">相続税法</a>（e-Gov法令検索）　<span class="law-asof" data-kind="hou"></span><br>条ごとに、章・節の順に掲載しています（本則のみ。附則は掲載していません）。条を開くと条文（項・号・表）を表示します。見出しのない条は、直前の条の見出しを表示しています。最新の内容は必ずリンク先の原文でご確認ください。</p>
       </div>
 
-      <div id="sub-qa" class="subpanel" role="tabpanel" hidden>
+      <div id="sub-rei" class="subpanel" role="tabpanel" hidden>
         <div class="search-box">
-          <input id="qa-q" type="search" placeholder="例：老人ホーム、代襲相続、地積規模、類似業種" autocomplete="off" aria-label="質疑応答事例を検索">
+          <input id="rei-q" type="search" placeholder="例：第5条の7、配偶者居住権、特定公益信託、延納" autocomplete="off" aria-label="相続税法施行令を検索">
         </div>
         <div class="filters">
-          <select id="qa-category-filter" class="select" aria-label="分類で絞り込み"></select>
+          <select id="rei-category-filter" class="select" aria-label="章で絞り込み"></select>
         </div>
-        <p id="qa-count" class="count"></p>
-        <ul id="qa-results" class="results"></ul>
-        <p class="source">出典：<a href="https://www.nta.go.jp/law/shitsugi/sozoku/01.htm" target="_blank" rel="noopener">質疑応答事例（相続税・贈与税）</a>・<a href="https://www.nta.go.jp/law/shitsugi/hyoka/01.htm" target="_blank" rel="noopener">質疑応答事例（財産の評価）</a>（国税庁ホームページ）　取得日：<span class="fetched"></span><br>事例を開くと全文（照会要旨・回答要旨・関係法令通達・注記）を表示します。最新の内容は必ずリンク先の原文でご確認ください。</p>
+        <p id="rei-count" class="count"></p>
+        <ul id="rei-results" class="results"></ul>
+        <p class="source">出典：<a href="https://laws.e-gov.go.jp/law/325CO0000000071" target="_blank" rel="noopener">相続税法施行令</a>（e-Gov法令検索）　<span class="law-asof" data-kind="rei"></span><br>条ごとに、章・節の順に掲載しています（本則のみ。附則は掲載していません）。条を開くと条文を表示します。見出しのない条は、直前の条の見出しを表示しています。最新の内容は必ずリンク先の原文でご確認ください。</p>
       </div>
 
-      <div id="sub-bk" class="subpanel" role="tabpanel" hidden>
+      <div id="sub-ki" class="subpanel" role="tabpanel" hidden>
         <div class="search-box">
-          <input id="bk-q" type="search" placeholder="例：保険、医療法人、東京国税局、平成23年" autocomplete="off" aria-label="文書回答事例を検索">
+          <input id="ki-q" type="search" placeholder="例：第1条、申告書の記載事項、物納、延納" autocomplete="off" aria-label="相続税法施行規則を検索">
         </div>
         <div class="filters">
-          <select id="bk-category-filter" class="select" aria-label="分類で絞り込み"></select>
+          <select id="ki-category-filter" class="select" aria-label="分類で絞り込み"></select>
         </div>
-        <p id="bk-count" class="count"></p>
-        <ul id="bk-results" class="results"></ul>
-        <p class="source">出典：文書回答事例（<a href="https://www.nta.go.jp/law/bunshokaito/sozoku/05_1.htm" target="_blank" rel="noopener">相続税</a>・<a href="https://www.nta.go.jp/law/bunshokaito/zoyo/06_1.htm" target="_blank" rel="noopener">贈与税</a>・<a href="https://www.nta.go.jp/law/bunshokaito/hyoka/07_1.htm" target="_blank" rel="noopener">財産の評価</a>、項目別）（国税庁ホームページ）　取得日：<span class="fetched"></span><br>事例を開くと全文（照会・回答と、同じ事例の別紙ページの照会の趣旨・事実関係・理由など）を表示します。文書回答は照会者が示した事実関係を前提としたものです。PDFの添付資料は掲載していないため、必ずリンク先の原文でご確認ください。</p>
+        <p id="ki-count" class="count"></p>
+        <ul id="ki-results" class="results"></ul>
+        <p class="source">出典：<a href="https://laws.e-gov.go.jp/law/325M50000040017" target="_blank" rel="noopener">相続税法施行規則</a>（e-Gov法令検索）　<span class="law-asof" data-kind="ki"></span><br>条の順に掲載しています（本則のみ。附則・別表・様式は掲載していません）。条を開くと条文を表示します。見出しのない条は、直前の条の見出しを表示しています。最新の内容は必ずリンク先の原文でご確認ください。</p>
       </div>
     </section>
 
@@ -209,10 +210,55 @@
         <p class="source">出典：個別通達（<a href="https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/souzoku.htm" target="_blank" rel="noopener">相続税関係</a>・<a href="https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/zaisan.htm" target="_blank" rel="noopener">財産評価関係</a>）（国税庁ホームページ）　取得日：<span class="fetched"></span><br>国税庁の目次（発遣日の新しい順）に掲載しています。業種目別株価の一覧表などPDFの資料は掲載していないため、リンク先の原文でご確認ください。</p>
       </div>
     </section>
+    <!-- 国税庁の記事 -->
+    <section id="tab-nta" class="panel" role="tabpanel" hidden>
+      <nav class="subtabs" role="tablist" aria-label="記事の種類">
+        <button class="subtab is-active" role="tab" data-sub="ta" aria-selected="true">タックスアンサー</button>
+        <button class="subtab" role="tab" data-sub="qa" aria-selected="false">質疑応答事例</button>
+        <button class="subtab" role="tab" data-sub="bk" aria-selected="false">文書回答事例</button>
+      </nav>
+
+      <div id="sub-ta" class="subpanel" role="tabpanel">
+        <div class="search-box">
+          <input id="ta-q" type="search" placeholder="例：4124、死亡保険金、暦年課税、路線価" autocomplete="off" aria-label="タックスアンサーを検索">
+        </div>
+        <div class="filters">
+          <select id="ta-category-filter" class="select" aria-label="分類で絞り込み"></select>
+        </div>
+        <p id="ta-count" class="count"></p>
+        <ul id="ta-results" class="results"></ul>
+        <p class="source">出典：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/code/index.htm#code04" target="_blank" rel="noopener">タックスアンサー（相続税・贈与税・財産の評価）</a>（国税庁ホームページ）　取得日：<span class="fetched"></span><br>記事を開くと全文を表示します。図は説明文と原文へのリンクで示しているため、図を含む記事や最新の内容は必ずリンク先の原文でご確認ください。</p>
+      </div>
+
+      <div id="sub-qa" class="subpanel" role="tabpanel" hidden>
+        <div class="search-box">
+          <input id="qa-q" type="search" placeholder="例：老人ホーム、代襲相続、地積規模、類似業種" autocomplete="off" aria-label="質疑応答事例を検索">
+        </div>
+        <div class="filters">
+          <select id="qa-category-filter" class="select" aria-label="分類で絞り込み"></select>
+        </div>
+        <p id="qa-count" class="count"></p>
+        <ul id="qa-results" class="results"></ul>
+        <p class="source">出典：<a href="https://www.nta.go.jp/law/shitsugi/sozoku/01.htm" target="_blank" rel="noopener">質疑応答事例（相続税・贈与税）</a>・<a href="https://www.nta.go.jp/law/shitsugi/hyoka/01.htm" target="_blank" rel="noopener">質疑応答事例（財産の評価）</a>（国税庁ホームページ）　取得日：<span class="fetched"></span><br>事例を開くと全文（照会要旨・回答要旨・関係法令通達・注記）を表示します。最新の内容は必ずリンク先の原文でご確認ください。</p>
+      </div>
+
+      <div id="sub-bk" class="subpanel" role="tabpanel" hidden>
+        <div class="search-box">
+          <input id="bk-q" type="search" placeholder="例：保険、医療法人、東京国税局、平成23年" autocomplete="off" aria-label="文書回答事例を検索">
+        </div>
+        <div class="filters">
+          <select id="bk-category-filter" class="select" aria-label="分類で絞り込み"></select>
+        </div>
+        <p id="bk-count" class="count"></p>
+        <ul id="bk-results" class="results"></ul>
+        <p class="source">出典：文書回答事例（<a href="https://www.nta.go.jp/law/bunshokaito/sozoku/05_1.htm" target="_blank" rel="noopener">相続税</a>・<a href="https://www.nta.go.jp/law/bunshokaito/zoyo/06_1.htm" target="_blank" rel="noopener">贈与税</a>・<a href="https://www.nta.go.jp/law/bunshokaito/hyoka/07_1.htm" target="_blank" rel="noopener">財産の評価</a>、項目別）（国税庁ホームページ）　取得日：<span class="fetched"></span><br>事例を開くと全文（照会・回答と、同じ事例の別紙ページの照会の趣旨・事実関係・理由など）を表示します。文書回答は照会者が示した事実関係を前提としたものです。PDFの添付資料は掲載していないため、必ずリンク先の原文でご確認ください。</p>
+      </div>
+    </section>
+
   </main>
 
   <footer class="site-footer">
-    <p>本辞書は国税庁ホームページの公開情報を取得して整理したもので、国税庁の公式サービスではありません。区分・テーマの説明は本辞書による概要です。実際の適用は必ず原文や税理士にご確認ください。<span id="item-total"></span></p>
+    <p>本辞書は国税庁ホームページとe-Gov法令検索の公開情報を取得して整理したもので、国税庁やデジタル庁の公式サービスではありません。区分・テーマの説明は本辞書による概要です。実際の適用は必ず原文や税理士にご確認ください。<span id="item-total"></span></p>
   </footer>
 
   <script src="app.js"></script>
