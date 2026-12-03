@@ -22,6 +22,8 @@
   --amb-bg: #fbf0dc;
   --on-accent: #ffffff;
   --mark: #fff3a3;
+  --law: #be123c;
+  --law-bg: #fff1f2;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -49,6 +51,8 @@
     --amb-bg: #3a2c10;
     --on-accent: #12151b;
     --mark: #5c4d12;
+    --law: #fb7185;
+    --law-bg: #3b1520;
     color-scheme: dark;
   }
 }
@@ -77,6 +81,8 @@
   --on-accent: #12151b;
   --mark: #5c4d12;
   color-scheme: dark;
+  --law: #fb7185;
+  --law-bg: #3b1520;
 }
 
 * { box-sizing: border-box; }
@@ -326,7 +332,9 @@ h5.article-h { font-size: 0.92rem; }
 .badge-ta { color: var(--hi); background: var(--hi-bg); }
 .badge-qa { color: var(--k8); background: var(--k8-bg); }
 .badge-bk { color: var(--fu); background: var(--fu-bg); }
+.badge-hou, .badge-rei, .badge-ki { color: var(--law); background: var(--law-bg); }
 .item-kihon { border-left-color: var(--k10); }
+.item-hou, .item-rei, .item-ki { border-left-color: var(--law); }
 .item-hyoka { border-left-color: var(--tea); }
 .item-so { border-left-color: var(--men); }
 .item-kobetsu { border-left-color: var(--amb); }
@@ -457,6 +465,10 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .article-body p.indent2 { padding-left: 2em; text-indent: -1em; }
 .article-body p.indent3 { padding-left: 3em; text-indent: -1em; }
 .article-body p.indent4, .article-body p.indent5 { padding-left: 4em; text-indent: -1em; }
+/* 法令の条文：項は1字、号は2字下げて番号を突き出す */
+.article-body p.law-para { padding-left: 1em; text-indent: -1em; }
+.law-num { font-weight: 600; }
+.article-body p.law-note { color: var(--muted); font-size: 0.85rem; }
 .article-body ul, .article-body ol { margin: 0 0 8px; padding-left: 1.4em; }
 .article-body .article-table-wrap { overflow-x: auto; margin: 0 0 10px; }
 .article-body table { border-collapse: collapse; font-size: 0.85rem; min-width: 100%; }

@@ -11,12 +11,16 @@
     ta: { label: "タックスアンサー", short: "タックスアンサー" },
     qa: { label: "質疑応答事例", short: "質疑応答事例" },
     bk: { label: "文書回答事例", short: "文書回答事例" },
+    hou: { label: "相続税法", short: "相続税法" },
+    rei: { label: "相続税法施行令", short: "施行令" },
+    ki: { label: "相続税法施行規則", short: "施行規則" },
   };
   var TSUTATSU = { kihon: true, hyoka: true, so: true, kobetsu: true };
-  var TABS = ["dict", "nta", "tsu"];
+  var LAW = { hou: true, rei: true, ki: true };
+  var TABS = ["dict", "law", "tsu", "nta"];
   var DICT_TABS = ["shoukei", "sozoku", "zoyo", "zaisan"];
   // サブタブのあるタブ（先頭が既定）
-  var SUBS = { dict: ["all", "shoukei", "sozoku", "zoyo", "zaisan"], nta: ["ta", "qa", "bk"], tsu: ["kihon", "hyoka", "so", "kobetsu"] };
+  var SUBS = { dict: ["all", "shoukei", "sozoku", "zoyo", "zaisan"], law: ["hou", "rei", "ki"], tsu: ["kihon", "hyoka", "so", "kobetsu"], nta: ["ta", "qa", "bk"] };
   // 種別ごとの掲載先（タブ・サブタブ）
   var HOME = {
     kihon: { tab: "tsu", sub: "kihon" },
@@ -26,6 +30,9 @@
     ta: { tab: "nta", sub: "ta" },
     qa: { tab: "nta", sub: "qa" },
     bk: { tab: "nta", sub: "bk" },
+    hou: { tab: "law", sub: "hou" },
+    rei: { tab: "law", sub: "rei" },
+    ki: { tab: "law", sub: "ki" },
   };
   var REF_PREVIEW = 8; // テーマで出典ごとに最初に表示する件数
   var INSTANCES = {};
@@ -358,14 +365,14 @@
 
   // 一覧の分類（目次の見出し）。通達は章・条、記事は国税庁の分類
   function categoryOf(type, cat) {
-    if (TSUTATSU[type]) return cat[0] || "";
+    if (TSUTATSU[type] || LAW[type]) return cat[0] || "";
     return cat.join(" › ");
   }
 
   function renderOne(a, terms, opts) {
     var titleParts = [];
     var no = noLabel(a);
-    var path = TSUTATSU[a.type] && a.type !== "kobetsu" ? a.path.slice(1).join(" › ") : opts.showType ? a.category : "";
+    var path = (TSUTATSU[a.type] && a.type !== "kobetsu") || LAW[a.type] ? a.path.slice(1).join(" › ") : opts.showType ? a.category : "";
     if (no || path) {
       titleParts.push(
         el("span", { class: "article-no" }, [
@@ -392,7 +399,7 @@
       body.appendChild(renderTags(a));
       body.appendChild(renderBody(a, terms));
       body.appendChild(
-        el("p", {}, [el("a", { class: "article-link", href: a.url, target: "_blank", rel: "noopener", text: "国税庁の原文を開く ↗" })])
+        el("p", {}, [el("a", { class: "article-link", href: a.url, target: "_blank", rel: "noopener", text: LAW[a.type] ? "e-Gov法令検索で原文を開く ↗" : "国税庁の原文を開く ↗" })])
       );
     });
     return el("li", { class: "item article item-" + a.type }, [details]);
@@ -400,6 +407,9 @@
 
   function asofLabel(a) {
     if (a.type === "kobetsu") return a.asof;
+    if (LAW[a.type]) return a.asof.replace(/^(\d{4})-(\d{2})-(\d{2})$/, function (_, y, m, d) {
+      return y + "年" + Number(m) + "月" + Number(d) + "日";
+    }) + "施行の内容（e-Gov法令検索）";
     if (/現在法令等$/.test(a.asof)) return a.asof.replace(/法令等$/, "の法令・通達等に基づく内容");
     return a.asof + "の法令・通達等に基づく内容";
   }
@@ -855,7 +865,7 @@
 
   /* ---------- タブ ---------- */
 
-  var view = { tab: "dict", sub: { dict: "all", nta: "ta", tsu: "kihon" }, id: "" };
+  var view = { tab: "dict", sub: { dict: "all", law: "hou", tsu: "kihon", nta: "ta" }, id: "" };
 
   function showView() {
     Array.prototype.forEach.call(document.querySelectorAll(".tab"), function (b) {
@@ -1069,6 +1079,11 @@
     Array.prototype.forEach.call(document.querySelectorAll(".fetched"), function (n) {
       n.textContent = fetched;
     });
+    // 法令タブ：法令ごとの施行日（取得した時点の最新の内容）
+    Array.prototype.forEach.call(document.querySelectorAll(".law-asof"), function (n) {
+      var info = (data.laws || {})[n.getAttribute("data-kind")];
+      if (info && info.asof) n.textContent = asofLabel({ type: n.getAttribute("data-kind"), asof: info.asof }).replace("（e-Gov法令検索）", "") + "（" + info.lawNum + "）";
+    });
     $("item-total").textContent = "収録 " + ARTICLES.length.toLocaleString() + " 件（取得日：" + fetched + "）";
 
     setupDocTab("dict", { types: Object.keys(TYPES), showType: true });
@@ -1076,6 +1091,9 @@
     setupDocTab("sozoku", { tab: "sozoku", showType: true });
     setupDocTab("zoyo", { tab: "zoyo", showType: true });
     setupDocTab("zaisan", { tab: "zaisan", showType: true });
+    setupDocTab("hou", { only: "hou", allLabel: "すべての章" });
+    setupDocTab("rei", { only: "rei", allLabel: "すべての章" });
+    setupDocTab("ki", { only: "ki", allLabel: "すべて" });
     setupDocTab("kihon", { only: "kihon", allLabel: "すべての章" });
     setupDocTab("hyoka", { only: "hyoka", allLabel: "すべての章" });
     setupDocTab("so", { only: "so", allLabel: "すべての条" });
