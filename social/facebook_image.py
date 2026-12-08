@@ -140,9 +140,23 @@ def build_svg(data, entry):
         y += 30
     room = int((960 - y) // 58)
     if room >= 2:
-        for line in wrap(t["desc"], 22, room):
+        # やさしい説明があればそれを、なければ辞書の説明を載せる
+        e = fp.easy_of(entry)
+        body = e.get("easy") or t["desc"]
+        for line in wrap(body, 22, room):
             out.append(text(96, y, line, 38))
             y += 58
+        # 余白があれば、ポイントも載せる（1つ1行まで）
+        points = e.get("points", [])
+        if points and int((960 - y - 24) // 54) >= 2:
+            y += 24
+            for pt in points:
+                if y + 54 > 960:
+                    break
+                line = wrap(pt, 24, 1)[0]
+                out.append(f'<circle cx="108" cy="{y - 12}" r="7" fill="{c["main"]}"/>')
+                out.append(text(128, y, line, 34, "#374151"))
+                y += 54
 
     # フッター
     out.append(text(984, 1010, "相続税区分辞書", 28, c["main"], 700, "end"))
