@@ -22,6 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs/data/dictionary.json"
+EASY = Path(__file__).resolve().parent / "easy.json"  # テーマごとのやさしい説明とポイント
 JST = timezone(timedelta(hours=9))
 
 TAB_ORDER = ["shoukei", "sozoku", "zoyo", "zaisan"]
@@ -43,6 +44,39 @@ MAX_RELATED = 3
 
 def load_data(path=DATA):
     return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def load_easy(path=EASY):
+    """{"タブ|区分key|テーマ名": {"easy": 説明, "points": [ポイント, …]}}"""
+    if not Path(path).exists():
+        return {}
+    return {k: v for k, v in json.loads(Path(path).read_text(encoding="utf-8")).items() if not k.startswith("_")}
+
+
+def easy_of(entry, easy=None):
+    easy = load_easy() if easy is None else easy
+    return easy.get(entry["tab"] + "|" + entry["cls"] + "|" + entry["topic"]["name"], {})
+
+
+def figure_lines(fg):
+    """辞書の図解（計算の仕方）を文字にする。"""
+    if not fg:
+        return []
+    if fg.get("type") == "flow":
+        marks = "①②③④⑤⑥⑦⑧⑨"
+        out = [marks[i] + " " + s["label"] for i, s in enumerate(fg["steps"])]
+        return out + (["→ " + fg["after"]] if fg.get("after") else [])
+    if fg.get("type") == "calc":
+        parts = []
+        for t in fg["terms"]:
+            label = t["label"] + ("（" + t["sub"] + "）" if t.get("sub") and len(t["sub"]) <= 16 else "")
+            parts.append((t["op"] + " " if t.get("op") else "") + label)
+        return parts
+    if fg.get("type") == "split":
+        out = [fg["total"]]
+        out += ["・" + x["label"] + "（" + x["share"] + "）：" + x["value"] + " → " + x["tax"] for x in fg["parts"]]
+        return out + [fg["result"]]
+    return []
 
 
 def topics(data):
@@ -94,10 +128,19 @@ def table_lines(tb):
     return lines
 
 
-def build_message(data, entry):
+def build_message(data, entry, easy=None):
     """投稿の本文。関係する通達・記事には国税庁の原文へのリンクを付け、辞書の公開ページの URL は載せない。"""
     t = entry["topic"]
-    lines = ["【今日の相続税区分】" + t["name"], "", "▶ 区分：" + entry["tab_label"] + "｜" + entry["cls_label"], "", t["desc"]]
+    lines = ["【今日の相続税区分】" + t["name"], "", "▶ 区分：" + entry["tab_label"] + "｜" + entry["cls_label"]]
+    e = easy_of(entry, easy)
+    if e.get("easy"):
+        lines += ["", "◆ ひとことで言うと", e["easy"]]
+    if e.get("points"):
+        lines += ["", "◆ ポイント"] + ["・" + p for p in e["points"]]
+    fig = figure_lines(t.get("figure"))
+    if fig:
+        lines += ["", "◆ " + ("計算の流れ" if t["figure"]["type"] == "flow" else "計算のしかた")] + fig
+    lines += ["", "◆ くわしく", t["desc"]]
 
     tables = ([t["table"]] if t.get("table") else []) + t.get("tables", [])
     if tables:

@@ -51,6 +51,21 @@ class MessageTest(unittest.TestCase):
             self.assertIn(fp.HASHTAGS[t["tab"]][0], msg)
             self.assertLess(len(msg), 5000)
 
+    def test_every_topic_has_easy_text(self):
+        easy = fp.load_easy()
+        for t in fp.topics(DATA):
+            e = fp.easy_of(t, easy)
+            self.assertTrue(e.get("easy"), t["topic"]["name"])
+            self.assertTrue(e.get("points"), t["topic"]["name"])
+            msg = fp.build_message(DATA, t, easy)
+            self.assertIn("◆ ひとことで言うと\n" + e["easy"], msg)
+            self.assertIn("◆ くわしく\n" + t["topic"]["desc"], msg)
+
+    def test_figure_in_message(self):
+        t = next(x for x in fp.topics(DATA) if x["topic"]["name"] == "相続税の計算の流れ（全体像）")
+        msg = fp.build_message(DATA, t)
+        self.assertIn("◆ 計算の流れ\n① 各人の課税価格を計算する", msg)
+
     def test_table_rows_in_message(self):
         t = next(x for x in fp.topics(DATA) if x["topic"]["name"] == "相続税の税率（速算表）")
         msg = fp.build_message(DATA, t)
