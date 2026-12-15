@@ -1,0 +1,2237 @@
+[
+ {
+  "date": "2026-12-15",
+  "added": [
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/17/09",
+    "kind": "qa",
+    "number": "7",
+    "title": "贈与を受けた金銭を共有持分の追加取得の対価に充てた場合の住宅取得等資金の贈与の特例の可否",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/17/09.htm"
+   }
+  ],
+  "removed": [],
+  "changed": [
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/01/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "民法第255条の規定により共有持分を取得した場合の相続税の課税関係",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/01/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/01/02",
+    "kind": "qa",
+    "number": "2",
+    "title": "家附の継子と相続税法第15条第2項の相続人",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/01/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/02/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "被相続人の準確定申告に係る還付金等",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/02/04",
+    "kind": "qa",
+    "number": "2",
+    "title": "確定申告書提出後に死亡した被相続人に係る還付加算金の課税関係",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/02/02",
+    "kind": "qa",
+    "number": "3",
+    "title": "所有権留保契約に基づいて割賦購入された住宅を相続により取得した場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/02/03",
+    "kind": "qa",
+    "number": "4",
+    "title": "支払期日未到来の既経過家賃と相続財産",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/02/05",
+    "kind": "qa",
+    "number": "5",
+    "title": "財団たる医療法人に対する残余財産分配請求権の相続性",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/05.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/02/06",
+    "kind": "qa",
+    "number": "6",
+    "title": "連生終身保険における高度障害保険金等の課税関係",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/06.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/02/07",
+    "kind": "qa",
+    "number": "7",
+    "title": "ハワイ州に所在するコンドミニアムの合有不動産権を相続税の課税対象とすることの可否",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/07.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/02/12",
+    "kind": "qa",
+    "number": "8",
+    "title": "相続開始時点で売買契約中であった不動産に係る相続税の課税",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/12.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/02/09",
+    "kind": "qa",
+    "number": "9",
+    "title": "未支給の国民年金に係る相続税の課税関係",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/09.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/02/10",
+    "kind": "qa",
+    "number": "10",
+    "title": "国家公務員の殉職によりその遺族に授与された賞じゅつ金の課税関係",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/10.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/02/11",
+    "kind": "qa",
+    "number": "11",
+    "title": "相互会社が株式会社に組織変更した場合の相続税の取扱い",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/11.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/03/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "特別夫婦年金保険に係る課税関係",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/03/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/03/02",
+    "kind": "qa",
+    "number": "2",
+    "title": "人身傷害補償保険の後遺障害保険金を定期金により受け取っていた者が死亡した場合に支払われる一時金",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/03/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/03/05",
+    "kind": "qa",
+    "number": "3",
+    "title": "建物更生共済契約に係る課税関係",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/03/05.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/03/06",
+    "kind": "qa",
+    "number": "4",
+    "title": "生前に退職している被相続人の死亡により元の勤務先から支払いを受ける特別弔慰金等",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/03/06.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/03/07",
+    "kind": "qa",
+    "number": "5",
+    "title": "被相続人の死亡退職に伴い遺族補償金として支給された金額",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/03/07.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/03/09",
+    "kind": "qa",
+    "number": "6",
+    "title": "死亡退職金の課税時期",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/03/09.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/03/10",
+    "kind": "qa",
+    "number": "7",
+    "title": "死亡退職金を辞退した場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/03/10.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/03/08",
+    "kind": "qa",
+    "number": "8",
+    "title": "失踪宣告が行われたことに伴い死亡退職金の支払いがあった場合の課税関係",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/03/08.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/03/11",
+    "kind": "qa",
+    "number": "9",
+    "title": "遺言に基づき遺産の換価代金で公益信託を設定した場合の相続税及び譲渡所得の課税関係",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/03/11.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/04/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "町内会に寄附した相続財産",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/04/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/04/02",
+    "kind": "qa",
+    "number": "2",
+    "title": "庭内神しの敷地等",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/04/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/05/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "加害者が死亡した場合における損害賠償金についての債務控除",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/05/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/05/02",
+    "kind": "qa",
+    "number": "2",
+    "title": "被相続人が雇用していた従業員を相続開始後に解雇し退職金を支払った場合の債務控除",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/05/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/05/03",
+    "kind": "qa",
+    "number": "3",
+    "title": "合名会社等の無限責任社員の会社債務についての債務控除の適用",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/05/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/05/04",
+    "kind": "qa",
+    "number": "4",
+    "title": "限定承認をした後に退職手当金が支給された場合の債務控除",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/05/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/06/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "外国人である被相続人の日本人妻と相続税法第15条第2項に規定する法定相続人",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/06/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/06/02",
+    "kind": "qa",
+    "number": "2",
+    "title": "代襲相続権の有無(1)",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/06/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/06/05",
+    "kind": "qa",
+    "number": "3",
+    "title": "代襲相続権の有無(2)",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/06/05.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/06/06",
+    "kind": "qa",
+    "number": "4",
+    "title": "代襲相続権の有無(3)",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/06/06.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/06/03",
+    "kind": "qa",
+    "number": "5",
+    "title": "相続税法第15条第3項の規定により実子とみなされる養子の範囲",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/06/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/06/04",
+    "kind": "qa",
+    "number": "6",
+    "title": "養子縁組前に出生した養子の子の代襲相続権の有無",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/06/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/07/02",
+    "kind": "qa",
+    "number": "1",
+    "title": "相続税法第18条の解釈",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/07/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/07/01",
+    "kind": "qa",
+    "number": "2",
+    "title": "相続を放棄した代襲相続人に遺贈財産がある場合の相続税の2割加算",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/07/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/07/04",
+    "kind": "qa",
+    "number": "3",
+    "title": "被相続人の直系卑属である者が養子となっている場合の相続税の2割加算",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/07/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/07/03",
+    "kind": "qa",
+    "number": "4",
+    "title": "被相続人の直系卑属でない者が養子となっている場合の相続税の2割加算",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/07/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/19/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "共同相続人に該当しない親権者が未成年者である子に代理して遺産分割協議書を作成する場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/19/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/08/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "無制限納税義務者に係る未成年者控除の控除不足額を制限納税義務者である未成年者から控除することの可否",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/08/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/08/05",
+    "kind": "qa",
+    "number": "2",
+    "title": "隠蔽又は仮装に係る財産があった場合の配偶者に対する相続税額の軽減",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/08/05.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/08/03",
+    "kind": "qa",
+    "number": "3",
+    "title": "配偶者に対する相続税額の軽減の規定の適用を受ける場合の「相続分不存在証明書」の適否",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/08/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/08/04",
+    "kind": "qa",
+    "number": "4",
+    "title": "米国籍を有する納税義務者が相続税の申告書に添付する印鑑証明書",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/08/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/09/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "変額年金保険契約に基づく年金に関する権利の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/09/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/09/02",
+    "kind": "qa",
+    "number": "2",
+    "title": "年金支給による退職金の評価及び遺族年金",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/09/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/10/10",
+    "kind": "qa",
+    "number": "1",
+    "title": "小規模宅地等の特例の適用を受けることができる者の範囲（人格のない社団）",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/10.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/10/01",
+    "kind": "qa",
+    "number": "2",
+    "title": "相続開始の年に被相続人から贈与を受けた宅地に係る小規模宅地等の特例の適用の可否",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/10/11",
+    "kind": "qa",
+    "number": "3",
+    "title": "小規模宅地等の特例の対象となる宅地等の範囲（財産管理人の事業）",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/11.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/10/02",
+    "kind": "qa",
+    "number": "4",
+    "title": "小規模宅地等の特例の対象となる私道",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/10/03",
+    "kind": "qa",
+    "number": "5",
+    "title": "共有家屋(貸家)の敷地の用に供されていた宅地等についての小規模宅地等の特例の選択",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/10/17",
+    "kind": "qa",
+    "number": "7",
+    "title": "遺留分侵害額の請求に伴い取得した宅地に係る小規模宅地等の特例の適用の可否（令和元年７月１日以降に開始した相続）",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/17.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/10/05",
+    "kind": "qa",
+    "number": "8",
+    "title": "小規模宅地等の特例の対象となる「被相続人等の居住の用に供されていた宅地等」の判定",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/05.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/10/06",
+    "kind": "qa",
+    "number": "9",
+    "title": "入院により空家となっていた建物の敷地についての小規模宅地等の特例",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/06.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/10/15",
+    "kind": "qa",
+    "number": "10",
+    "title": "老人ホームへの入所により空家となっていた建物の敷地についての小規模宅地等の特例（平成26年1月1日以後に相続又は遺贈により取得する場合の取扱い）",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/15.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/10/16",
+    "kind": "qa",
+    "number": "11",
+    "title": "老人ホームに入所していた被相続人が要介護認定の申請中に死亡した場合の小規模宅地等の特例",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/16.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/10/12",
+    "kind": "qa",
+    "number": "12",
+    "title": "被相続人の共有する土地が被相続人等の居住の用と貸家の敷地の用に供されていた場合の小規模宅地等の特例",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/12.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/10/08",
+    "kind": "qa",
+    "number": "13",
+    "title": "特定居住用宅地等の要件の一つである「相続開始時から申告期限まで引き続き当該建物に居住していること」の意義",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/08.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/10/14",
+    "kind": "qa",
+    "number": "14",
+    "title": "単身赴任中の相続人が取得した被相続人の居住用宅地等についての小規模宅地等の特例",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/14.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/10/09",
+    "kind": "qa",
+    "number": "15",
+    "title": "特定同族会社に貸し付けられていた建物が相続税の申告期限までに建て替えられた場合の小規模宅地等の特例",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/09.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/10/18",
+    "kind": "qa",
+    "number": "16",
+    "title": "法人所有建物の建替え中に相続開始した場合の小規模宅地等の特例の適用",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/18.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/11/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "認定死亡と相続開始があったことを知った日",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/11/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/11/03",
+    "kind": "qa",
+    "number": "2",
+    "title": "共同相続人の1人が遺産分割の調停において相続財産を取得しないことが確定した場合の相続税法第32条第1項の規定に基づく更正の請求",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/11/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/11/02",
+    "kind": "qa",
+    "number": "3",
+    "title": "被相続人が外国人である場合の未分割財産に対する課税",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/11/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/11/04",
+    "kind": "qa",
+    "number": "4",
+    "title": "暦年課税の適用を受けた贈与財産について評価誤りが判明した場合の相続税の課税価格に加算される財産の価額",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/11/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/20/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "15年以内の年賦延納をすることができる場合の不動産の占める割合の計算",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/20/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/12/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "相続財産の寄附を受けた公益法人が当該財産の売却代金を法人の事業の用に供した場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/12/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/12/02",
+    "kind": "qa",
+    "number": "2",
+    "title": "相続開始後に相続財産である山林について宅地開発を行い道路部分を市に贈与した場合の租税特別措置法第70条の適用",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/12/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/13/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "遺産の換価分割のための相続登記と贈与税",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/13/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/14/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "社会保険診療報酬の所得計算の特例の適用を受けた青色申告事業主が配偶者に支給した専従者給与と贈与税",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/14/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/14/02",
+    "kind": "qa",
+    "number": "2",
+    "title": "使用貸借に係る農地の離作料と贈与税",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/14/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/14/03",
+    "kind": "qa",
+    "number": "3",
+    "title": "遺言書の内容と異なる遺産の分割と贈与税",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/14/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/14/04",
+    "kind": "qa",
+    "number": "4",
+    "title": "父所有の家屋に子が増築した場合の贈与税の課税関係",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/14/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/14/05",
+    "kind": "qa",
+    "number": "5",
+    "title": "生命保険契約について契約者変更があった場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/14/05.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/14/07",
+    "kind": "qa",
+    "number": "6",
+    "title": "夫婦財産契約と贈与税",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/14/07.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/14/06",
+    "kind": "qa",
+    "number": "7",
+    "title": "医療法人の出資持分の変更があった場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/14/06.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/14/08",
+    "kind": "qa",
+    "number": "8",
+    "title": "賃貸アパートの贈与に係る負担付贈与通達の適用関係",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/14/08.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/15/03",
+    "kind": "qa",
+    "number": "1",
+    "title": "特定障害者扶養信託契約の信託財産の範囲",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/15/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/15/01",
+    "kind": "qa",
+    "number": "2",
+    "title": "特定障害者扶養信託契約の「特別障害者の居住の用に供する不動産」の範囲",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/15/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/15/02",
+    "kind": "qa",
+    "number": "3",
+    "title": "特定障害者扶養信託契約に係る財産を一部払い出し受益者のための居住用不動産を取得することの可否",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/15/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/15/04",
+    "kind": "qa",
+    "number": "4",
+    "title": "障害者非課税信託申告書を提出した後に特定障害者に該当しないこととなった場合の贈与税の取扱い",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/15/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "贈与により取得したものとみなされる保険金で配偶者が居住用不動産を取得した場合の贈与税の配偶者控除",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16/06",
+    "kind": "qa",
+    "number": "2",
+    "title": "低額譲受けによる利益相当額についての贈与税の配偶者控除の適用",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16/06.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16/07",
+    "kind": "qa",
+    "number": "3",
+    "title": "贈与税の配偶者控除の適用を受ける場合における居住用不動産の居住の用に供する時期",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16/07.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16/02",
+    "kind": "qa",
+    "number": "4",
+    "title": "贈与を受けた土地の上に他人が建物を建築し、その建物に当該土地の受贈者が居住した場合の贈与税の配偶者控除",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16/03",
+    "kind": "qa",
+    "number": "5",
+    "title": "贈与税の配偶者控除の対象となる居住用不動産の範囲（1）",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16/04",
+    "kind": "qa",
+    "number": "6",
+    "title": "贈与税の配偶者控除の対象となる居住用不動産の範囲（2）",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16/05",
+    "kind": "qa",
+    "number": "7",
+    "title": "日本国籍を有しない者が受ける贈与税の配偶者控除に係る贈与税の申告書の添付書類",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16/05.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16b/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "贈与税に係る外国税額控除",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16b/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16a/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "国外財産の贈与を受けた場合の相続時精算課税の適用",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16a/02",
+    "kind": "qa",
+    "number": "2",
+    "title": "相続時精算課税における相続税の納付義務の承継等",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16a/05",
+    "kind": "qa",
+    "number": "3",
+    "title": "相続時精算課税適用者の相続人が特定贈与者である父母のみの場合の納税に係る権利義務の承継",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/05.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16a/03",
+    "kind": "qa",
+    "number": "4",
+    "title": "承継相続人が特定贈与者より先に死亡した場合の再承継",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16a/04",
+    "kind": "qa",
+    "number": "5",
+    "title": "受贈者が外国に居住している場合の相続時精算課税の適用",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16a/08",
+    "kind": "qa",
+    "number": "6",
+    "title": "少額贈与の申告書への記載の要否",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/08.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16a/09",
+    "kind": "qa",
+    "number": "7",
+    "title": "期限後申告になったことによる相続時精算課税に係る贈与税の特別控除額の翌年以降への繰越し",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/09.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16a/15",
+    "kind": "qa",
+    "number": "8",
+    "title": "相続時精算課税選択届出書を単独で提出した後に贈与税の期限後申告書を提出する場合の相続時精算課税の適用の可否（令和６年１月１日以後の贈与の場合）",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/15.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16a/16",
+    "kind": "qa",
+    "number": "10",
+    "title": "相続時精算課税に係る贈与により取得した財産について申告漏れ等が判明し修正申告を行う場合の特別控除の適用（令和６年１月１日以後の贈与の場合）",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/16.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16a/17",
+    "kind": "qa",
+    "number": "11",
+    "title": "特定贈与者が贈与をした年の中途に死亡した場合の相続税及び贈与税の課税価格に加算等される贈与財産の価額（令和６年１月１日以後に２人以上の特定贈与者からの贈与があった場合）",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/17.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16a/18",
+    "kind": "qa",
+    "number": "13",
+    "title": "相続時精算課税に係る贈与により取得した財産について贈与税の除斥期間経過後に評価誤り等が判明した場合の相続税の課税価格に加算される金額（令和６年１月１日以後の贈与の場合）",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/18.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16a/11",
+    "kind": "qa",
+    "number": "14",
+    "title": "特定贈与者から贈与を受けた財産について遺留分侵害額の請求に基づき支払うべき金銭の額が確定した場合の課税価格の計算",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/11.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16a/12",
+    "kind": "qa",
+    "number": "15",
+    "title": "相続時精算課税適用者に係る相続税額の加算",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/12.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16a/19",
+    "kind": "qa",
+    "number": "16",
+    "title": "特定贈与者よりも先に相続時精算課税適用者が死亡し、その相続人が特定贈与者の一親等の血族等以外の者である場合の相続税の２割加算",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/19.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/16a/14",
+    "kind": "qa",
+    "number": "17",
+    "title": "未分割の場合の課税価格（相続時精算課税適用財産がある場合）",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/14.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/17/05",
+    "kind": "qa",
+    "number": "1",
+    "title": "住宅用家屋の新築等の対価又は増改築等の費用の範囲",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/17/05.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/17/01",
+    "kind": "qa",
+    "number": "2",
+    "title": "贈与により取得したものとみなされる生命保険金を住宅取得資金に充てた場合の住宅取得等資金の贈与の特例の適用",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/17/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/17/07",
+    "kind": "qa",
+    "number": "3",
+    "title": "店舗兼住宅を取得した場合の床面積要件",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/17/07.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/17/02",
+    "kind": "qa",
+    "number": "4",
+    "title": "住宅取得等資金の贈与を受けた者が年の中途で出国した場合の住宅取得等資金の贈与の特例の適用の可否",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/17/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/17/03",
+    "kind": "qa",
+    "number": "5",
+    "title": "受贈した金銭を一般定期借地権に係る権利金又は保証金に充てた場合の住宅取得等資金の贈与の特例の適用の可否",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/17/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/17/06",
+    "kind": "qa",
+    "number": "6",
+    "title": "住宅用家屋を新築するための土地の購入資金に充てるために金銭の贈与を受けた場合における住宅取得等資金の贈与の特例の適用の可否",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/17/06.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/17/08",
+    "kind": "qa",
+    "number": "8",
+    "title": "住宅取得等資金の贈与と住宅借入金等特別控除との関係",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/17/08.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/13",
+    "kind": "qa",
+    "number": "1",
+    "title": "納税猶予の対象となる農地(1)",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/13.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/01",
+    "kind": "qa",
+    "number": "2",
+    "title": "納税猶予の対象となる農地(2)",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/07",
+    "kind": "qa",
+    "number": "3",
+    "title": "農業の用に供されていた農地",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/07.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/14",
+    "kind": "qa",
+    "number": "4",
+    "title": "土地区画整理事業に係る土地",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/14.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/15",
+    "kind": "qa",
+    "number": "5",
+    "title": "納税猶予の特例の適用を受けた休耕地をその後転用した場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/15.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/16",
+    "kind": "qa",
+    "number": "6",
+    "title": "市民菜園として貸し付けている農地",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/16.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/17",
+    "kind": "qa",
+    "number": "7",
+    "title": "レジャー農園の用に供されている農地",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/17.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/02",
+    "kind": "qa",
+    "number": "8",
+    "title": "調整水田に対する納税猶予の適用",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/35",
+    "kind": "qa",
+    "number": "9",
+    "title": "対象年の前年以前又は対象年に農地法第5条の許可を受けた農地等の贈与を行った場合の贈与税の納税猶予の適用",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/35.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/03",
+    "kind": "qa",
+    "number": "10",
+    "title": "相続税の納税猶予の適用を受けることができる農業相続人",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/08",
+    "kind": "qa",
+    "number": "11",
+    "title": "納税猶予の適用を受ける場合の贈与者の農業に従事していた期間",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/08.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/04",
+    "kind": "qa",
+    "number": "12",
+    "title": "修正申告等による増差税額の納税猶予の適用",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/18",
+    "kind": "qa",
+    "number": "13",
+    "title": "修正申告等に係る贈与税（相続税）額の納税猶予に係る加算税",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/18.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/09",
+    "kind": "qa",
+    "number": "14",
+    "title": "納付すべき相続税額が算出されない配偶者についての納税猶予の適用",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/09.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/10",
+    "kind": "qa",
+    "number": "15",
+    "title": "相続税の特例農地等の一部について地役権が設定された場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/10.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/05",
+    "kind": "qa",
+    "number": "16",
+    "title": "特例農地等の一部を市に寄附した場合の100分の20の判定",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/05.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/19",
+    "kind": "qa",
+    "number": "17",
+    "title": "農業協同組合の受託経営に係る農地",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/19.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/20",
+    "kind": "qa",
+    "number": "18",
+    "title": "鉄塔の建替え工事のため仮鉄塔の敷地として一時使用されている土地",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/20.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/21",
+    "kind": "qa",
+    "number": "19",
+    "title": "砂利採取中の土地",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/21.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/23",
+    "kind": "qa",
+    "number": "20",
+    "title": "農地所有適格法人に貸し付けることとなった農地",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/23.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/24",
+    "kind": "qa",
+    "number": "21",
+    "title": "同一年中に複数の者に贈与した場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/24.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/25",
+    "kind": "qa",
+    "number": "22",
+    "title": "農業所得の申告が贈与者以外の者によって行われていた場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/25.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/26",
+    "kind": "qa",
+    "number": "23",
+    "title": "貸付農地がある場合の贈与税の納税猶予の適用",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/26.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/27",
+    "kind": "qa",
+    "number": "24",
+    "title": "同一年中に2人の贈与者から農地等の生前一括贈与を受けた場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/27.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/28",
+    "kind": "qa",
+    "number": "25",
+    "title": "2人以上の者が農地等を共有で相続した場合の納税猶予の特例の可否",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/28.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/29",
+    "kind": "qa",
+    "number": "26",
+    "title": "未成年者が農業相続人となった場合の農業所得の申告",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/29.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/30",
+    "kind": "qa",
+    "number": "27",
+    "title": "相続放棄と相続税の納税猶予",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/30.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/31",
+    "kind": "qa",
+    "number": "28",
+    "title": "未成年者が農業相続人となる場合の農業委員会の証明",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/31.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/32",
+    "kind": "qa",
+    "number": "29",
+    "title": "納税猶予の特例の適用を受けている農地等の大半が収用により譲渡されたために農業経営を廃止した場合の利子税の特例",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/32.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/33",
+    "kind": "qa",
+    "number": "30",
+    "title": "仮換地が指定されている相続税の納税猶予の適用を受けている農地等について特定転用を受けた者が、その後の換地処分により清算金の交付を受けた場合の猶予期限の確定処理",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/33.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/34",
+    "kind": "qa",
+    "number": "31",
+    "title": "経営移譲年金の受給資格取得のために経営移譲が行われていた場合の相続税の納税猶予の特例の適用",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/34.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/11",
+    "kind": "qa",
+    "number": "32",
+    "title": "特例適用農地の譲渡代金の一部について代替農地の取得の見積承認申請があった場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/11.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/06",
+    "kind": "qa",
+    "number": "33",
+    "title": "特例農地等について農業経営基盤強化促進法第7条第2号に掲げる事業（農地売渡信託等事業）による信託契約を締結した場合の納税猶予期限の確定",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/06.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/sozoku/18/12",
+    "kind": "qa",
+    "number": "34",
+    "title": "特定農業団体に対し農作業の一部を委託した場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/12.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/01/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "共有地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/01/02",
+    "kind": "qa",
+    "number": "2",
+    "title": "土地の地目の判定",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/01/03",
+    "kind": "qa",
+    "number": "3",
+    "title": "土地の地目の判定－農地",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/01/06",
+    "kind": "qa",
+    "number": "4",
+    "title": "採草放牧地の地目",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/06.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/01/04",
+    "kind": "qa",
+    "number": "5",
+    "title": "地目の異なる土地が一体として利用されている場合の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/01/05",
+    "kind": "qa",
+    "number": "6",
+    "title": "「実際の地積」によることの意義",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/05.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/01/07",
+    "kind": "qa",
+    "number": "7",
+    "title": "山林の地積",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/07.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/02/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "宅地の評価単位",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/02/02",
+    "kind": "qa",
+    "number": "2",
+    "title": "宅地の評価単位－自用地",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/02/03",
+    "kind": "qa",
+    "number": "3",
+    "title": "宅地の評価単位－自用地と自用地以外の宅地が連接している場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/02/04",
+    "kind": "qa",
+    "number": "4",
+    "title": "宅地の評価単位－使用貸借",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/02/12",
+    "kind": "qa",
+    "number": "5",
+    "title": "宅地の評価単位－貸宅地と貸家建付地",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/12.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/02/05",
+    "kind": "qa",
+    "number": "6",
+    "title": "宅地の評価単位－貸宅地",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/05.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/02/06",
+    "kind": "qa",
+    "number": "7",
+    "title": "宅地の評価単位－借地権",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/06.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/02/07",
+    "kind": "qa",
+    "number": "8",
+    "title": "宅地の評価単位－地目の異なる土地が一体として利用されている場合(1)",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/07.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/02/08",
+    "kind": "qa",
+    "number": "9",
+    "title": "宅地の評価単位－自用地と借地権",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/08.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/02/09",
+    "kind": "qa",
+    "number": "10",
+    "title": "宅地の評価単位－地目の異なる土地が一体として利用されている場合(2)",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/09.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/02/13",
+    "kind": "qa",
+    "number": "11",
+    "title": "宅地の評価単位－共同ビルの敷地",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/13.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/02/10",
+    "kind": "qa",
+    "number": "12",
+    "title": "宅地の評価単位－不合理分割(1)",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/10.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/02/11",
+    "kind": "qa",
+    "number": "13",
+    "title": "宅地の評価単位－不合理分割(2)",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/11.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "正面路線の判定(1)",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/02",
+    "kind": "qa",
+    "number": "2",
+    "title": "正面路線の判定(2)",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/31",
+    "kind": "qa",
+    "number": "3",
+    "title": "正面路線に2以上の路線価が付されている場合の宅地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/31.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/23",
+    "kind": "qa",
+    "number": "4",
+    "title": "宅地が2以上の地区にまたがる場合の画地調整",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/23.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/03",
+    "kind": "qa",
+    "number": "5",
+    "title": "地区の異なる2以上の路線に接する宅地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/04",
+    "kind": "qa",
+    "number": "6",
+    "title": "側方路線影響加算又は二方路線影響加算と間口狭小補正との関係",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/05",
+    "kind": "qa",
+    "number": "7",
+    "title": "側方路線に宅地の一部が接している場合の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/05.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/24",
+    "kind": "qa",
+    "number": "8",
+    "title": "側方路線影響加算の計算例－不整形地の場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/24.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/25",
+    "kind": "qa",
+    "number": "9",
+    "title": "二方路線影響加算の方法",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/25.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/26",
+    "kind": "qa",
+    "number": "10",
+    "title": "側方路線影響加算等の計算－特定路線価を設定した場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/26.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/27",
+    "kind": "qa",
+    "number": "11",
+    "title": "2の路線に接する宅地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/27.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/06",
+    "kind": "qa",
+    "number": "12",
+    "title": "三方又は四方が路線に接する宅地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/06.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/28",
+    "kind": "qa",
+    "number": "13",
+    "title": "側方路線影響加算又は二方路線影響加算の方法－三方路線に面する場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/28.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/29",
+    "kind": "qa",
+    "number": "14",
+    "title": "多数の路線に接する宅地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/29.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/07",
+    "kind": "qa",
+    "number": "15",
+    "title": "路線価の高い路線の影響を受ける度合いが著しく少ない場合の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/07.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/08",
+    "kind": "qa",
+    "number": "16",
+    "title": "間口距離の求め方",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/08.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/09",
+    "kind": "qa",
+    "number": "17",
+    "title": "間口が狭い宅地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/09.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/10",
+    "kind": "qa",
+    "number": "18",
+    "title": "屈折路に面する宅地の間口距離の求め方",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/10.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/11",
+    "kind": "qa",
+    "number": "19",
+    "title": "不整形地の奥行距離の求め方",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/11.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/12",
+    "kind": "qa",
+    "number": "20",
+    "title": "屈折路に面する不整形地の想定整形地のとり方",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/12.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/13",
+    "kind": "qa",
+    "number": "21",
+    "title": "不整形地の評価－区分した整形地を基として評価する場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/13.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/14",
+    "kind": "qa",
+    "number": "22",
+    "title": "不整形地の評価－計算上の奥行距離を基として評価する場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/14.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/15",
+    "kind": "qa",
+    "number": "23",
+    "title": "不整形地の評価－近似整形地を基として評価する場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/15.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/16",
+    "kind": "qa",
+    "number": "24",
+    "title": "不整形地の評価－差引き計算により評価する場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/16.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/17",
+    "kind": "qa",
+    "number": "25",
+    "title": "不整形地の評価－不整形地としての評価を行わない場合(1)",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/17.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/18",
+    "kind": "qa",
+    "number": "26",
+    "title": "不整形地の評価－不整形地としての評価を行わない場合(2)",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/18.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/30",
+    "kind": "qa",
+    "number": "27",
+    "title": "無道路地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/30.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/19",
+    "kind": "qa",
+    "number": "28",
+    "title": "接道義務を満たしていない宅地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/19.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/20",
+    "kind": "qa",
+    "number": "29",
+    "title": "がけ地等を有する宅地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/20.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/21",
+    "kind": "qa",
+    "number": "30",
+    "title": "がけ地等を有する宅地の評価－南東を向いている場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/21.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/03/22",
+    "kind": "qa",
+    "number": "31",
+    "title": "がけ地等を有する宅地の評価－2方向にがけ地部分を有する場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/22.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/20/14",
+    "kind": "qa",
+    "number": "1",
+    "title": "地積規模の大きな宅地の評価－地積規模の判定",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/14.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/20/01",
+    "kind": "qa",
+    "number": "2",
+    "title": "地積規模の大きな宅地の評価－共有地の場合の地積規模の判定",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/20/02",
+    "kind": "qa",
+    "number": "3",
+    "title": "地積規模の大きな宅地の評価－工業専用地域とそれ以外の用途地域にわたる場合の用途地域の判定",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/20/03",
+    "kind": "qa",
+    "number": "4",
+    "title": "地積規模の大きな宅地の評価－指定容積率の異なる2以上の地域にわたる場合の容積率の判定",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/20/04",
+    "kind": "qa",
+    "number": "5",
+    "title": "地積規模の大きな宅地の評価－基準容積率が指定容積率を下回る場合の容積率の判定",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/20/05",
+    "kind": "qa",
+    "number": "6",
+    "title": "地積規模の大きな宅地の評価－正面路線が2以上の地区にわたる場合の地区の判定",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/05.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/20/06",
+    "kind": "qa",
+    "number": "7",
+    "title": "地積規模の大きな宅地の評価－倍率地域に所在する場合の評価方法",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/06.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/20/07",
+    "kind": "qa",
+    "number": "8",
+    "title": "地積規模の大きな宅地の評価－市街地農地等",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/07.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/20/08",
+    "kind": "qa",
+    "number": "9",
+    "title": "地積規模の大きな宅地の評価－計算例①（一般的な宅地の場合）",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/08.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/20/09",
+    "kind": "qa",
+    "number": "10",
+    "title": "地積規模の大きな宅地の評価－計算例②（用途地域が工業専用地域とそれ以外の地域にわたる場合）",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/09.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/20/10",
+    "kind": "qa",
+    "number": "11",
+    "title": "地積規模の大きな宅地の評価－計算例③（指定容積率の異なる2以上の地域にわたる場合）",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/10.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/20/11",
+    "kind": "qa",
+    "number": "12",
+    "title": "地積規模の大きな宅地の評価－計算例④（正面路線が2以上の地区にわたる場合）",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/11.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/20/12",
+    "kind": "qa",
+    "number": "13",
+    "title": "地積規模の大きな宅地の評価－計算例⑤（倍率地域に所在する宅地の場合）",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/12.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/20/13",
+    "kind": "qa",
+    "number": "14",
+    "title": "地積規模の大きな宅地の評価－計算例⑥（不整形地の場合）",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/13.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/20/15",
+    "kind": "qa",
+    "number": "15",
+    "title": "地積規模の大きな宅地の評価－計算例⑦（市街地農地の場合）",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/15.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "土地の評価単位－地目の異なる土地を一団として評価する場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/22",
+    "kind": "qa",
+    "number": "2",
+    "title": "土地の評価単位－市街地農地等",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/22.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/02",
+    "kind": "qa",
+    "number": "3",
+    "title": "市街地農地等の評価単位",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/03",
+    "kind": "qa",
+    "number": "4",
+    "title": "一団の雑種地の判定",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/23",
+    "kind": "qa",
+    "number": "5",
+    "title": "借地権の意義",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/23.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/24",
+    "kind": "qa",
+    "number": "6",
+    "title": "区分地上権に準ずる地役権の意義",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/24.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/25",
+    "kind": "qa",
+    "number": "7",
+    "title": "占用権の意義",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/25.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/26",
+    "kind": "qa",
+    "number": "8",
+    "title": "がけ地補正率を適用するがけ地等を有する宅地",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/26.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/27",
+    "kind": "qa",
+    "number": "9",
+    "title": "容積率の異なる2以上の地域にわたる宅地の評価(1)",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/27.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/28",
+    "kind": "qa",
+    "number": "10",
+    "title": "容積率の異なる2以上の地域にわたる宅地の評価(2)",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/28.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/35",
+    "kind": "qa",
+    "number": "11",
+    "title": "容積率の異なる2以上の地域にわたる宅地の一部が都市計画道路予定地の区域内となる宅地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/35.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/29",
+    "kind": "qa",
+    "number": "12",
+    "title": "倍率方式によって評価する土地の実際の面積が台帳地積と異なる場合の取扱い",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/29.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/04",
+    "kind": "qa",
+    "number": "13",
+    "title": "固定資産税評価額が付されていない土地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/05",
+    "kind": "qa",
+    "number": "14",
+    "title": "私道の用に供されている宅地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/05.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/06",
+    "kind": "qa",
+    "number": "15",
+    "title": "不特定多数の者の通行の用に供されている私道",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/06.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/51",
+    "kind": "qa",
+    "number": "16",
+    "title": "歩道状空地の用に供されている宅地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/51.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/07",
+    "kind": "qa",
+    "number": "17",
+    "title": "土地区画整理事業施行中の宅地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/07.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/30",
+    "kind": "qa",
+    "number": "18",
+    "title": "造成中の宅地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/30.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/39",
+    "kind": "qa",
+    "number": "19",
+    "title": "農業用施設用地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/39.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/40",
+    "kind": "qa",
+    "number": "20",
+    "title": "農用地区域内等以外の地域に存する農業用施設の用に供されている土地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/40.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/08",
+    "kind": "qa",
+    "number": "21",
+    "title": "一般定期借地権の目的となっている宅地の評価－簡便法(1)",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/08.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/09",
+    "kind": "qa",
+    "number": "22",
+    "title": "一般定期借地権の目的となっている宅地の評価－簡便法(2)",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/09.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/41",
+    "kind": "qa",
+    "number": "23",
+    "title": "複数の地目の土地を一体利用している貸宅地等の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/41.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/10",
+    "kind": "qa",
+    "number": "24",
+    "title": "区分地上権の目的となっている宅地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/10.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/31",
+    "kind": "qa",
+    "number": "25",
+    "title": "区分地上権に準ずる地役権の目的となっている宅地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/31.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/42",
+    "kind": "qa",
+    "number": "26",
+    "title": "借地権と区分地上権に準ずる地役権とが競合する場合の宅地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/42.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/11",
+    "kind": "qa",
+    "number": "27",
+    "title": "貸家が空き家となっている場合の貸家建付地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/11.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/12",
+    "kind": "qa",
+    "number": "28",
+    "title": "貸家建付地等の評価における一時的な空室の範囲",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/12.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/13",
+    "kind": "qa",
+    "number": "29",
+    "title": "従業員社宅の敷地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/13.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/32",
+    "kind": "qa",
+    "number": "30",
+    "title": "借地権の及ぶ範囲",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/32.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/33",
+    "kind": "qa",
+    "number": "31",
+    "title": "構築物の賃借人の土地に対する権利の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/33.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/14",
+    "kind": "qa",
+    "number": "32",
+    "title": "農地の評価上の分類",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/14.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/15",
+    "kind": "qa",
+    "number": "33",
+    "title": "市街地農地等を宅地比準方式で評価する場合の形状による条件差",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/15.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/44",
+    "kind": "qa",
+    "number": "34",
+    "title": "生産緑地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/44.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/16",
+    "kind": "qa",
+    "number": "35",
+    "title": "農地法の許可を受けないで他人に耕作させている農地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/16.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/17",
+    "kind": "qa",
+    "number": "36",
+    "title": "市民農園として貸し付けている農地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/17.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/36",
+    "kind": "qa",
+    "number": "37",
+    "title": "農用地利用集積計画の公告により賃借権が設定されている農地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/36.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/48",
+    "kind": "qa",
+    "number": "38",
+    "title": "農地中間管理機構に賃貸借により貸し付けられている農地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/48.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/52",
+    "kind": "qa",
+    "number": "39",
+    "title": "認定事業計画に基づき貸し付けられている農地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/52.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/37",
+    "kind": "qa",
+    "number": "40",
+    "title": "10年以上の期間の定めのある賃貸借により貸し付けられている農地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/37.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/45",
+    "kind": "qa",
+    "number": "41",
+    "title": "特別緑地保全地区内で管理協定が締結されている山林の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/45.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/46",
+    "kind": "qa",
+    "number": "42",
+    "title": "市民緑地契約が締結されている土地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/46.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/47",
+    "kind": "qa",
+    "number": "43",
+    "title": "風景地保護協定が締結されている土地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/47.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/53",
+    "kind": "qa",
+    "number": "44",
+    "title": "生物多様性維持協定が締結されている土地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/53.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/49",
+    "kind": "qa",
+    "number": "45",
+    "title": "景観重要建造物である家屋及びその敷地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/49.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/50",
+    "kind": "qa",
+    "number": "46",
+    "title": "歴史的風致形成建造物である家屋及びその敷地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/50.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/38",
+    "kind": "qa",
+    "number": "47",
+    "title": "市街化調整区域内にある雑種地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/38.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/18",
+    "kind": "qa",
+    "number": "48",
+    "title": "雑種地の賃借権の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/18.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/19",
+    "kind": "qa",
+    "number": "49",
+    "title": "貸駐車場として利用している土地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/19.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/20",
+    "kind": "qa",
+    "number": "50",
+    "title": "臨時的な使用に係る賃借権の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/20.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/21",
+    "kind": "qa",
+    "number": "51",
+    "title": "一時使用のための借地権の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/21.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/04/34",
+    "kind": "qa",
+    "number": "52",
+    "title": "公開空地のある宅地の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/34.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/19/01",
+    "kind": "qa",
+    "number": "53",
+    "title": "増改築等に係る家屋の状況に応じた固定資産税評価額が付されていない家屋の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/19/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/05/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "同族株主の判定",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/05/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/05/02",
+    "kind": "qa",
+    "number": "2",
+    "title": "同族会社が株主である場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/05/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/05/03",
+    "kind": "qa",
+    "number": "3",
+    "title": "同族株主がいない会社の株主の議決権割合の判定",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/05/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/05/04",
+    "kind": "qa",
+    "number": "4",
+    "title": "遺産が未分割である場合の議決権割合の判定",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/05/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/06/02",
+    "kind": "qa",
+    "number": "1",
+    "title": "従業員の範囲",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/06/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/06/01",
+    "kind": "qa",
+    "number": "2",
+    "title": "事業年度を変更している場合の「直前期末以前1年間における取引金額」の計算",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/06/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/07/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "直後期末の方が課税時期に近い場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/07/06",
+    "kind": "qa",
+    "number": "2",
+    "title": "1株当たりの配当金額－株主優待利用券等による経済的利益相当額がある場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/06.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/07/03",
+    "kind": "qa",
+    "number": "3",
+    "title": "1株当たりの利益金額－固定資産の譲渡が数回ある場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/07/04",
+    "kind": "qa",
+    "number": "4",
+    "title": "1株当たりの利益金額－種類の異なる非経常的な損益がある場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/07/07",
+    "kind": "qa",
+    "number": "5",
+    "title": "1株当たりの利益金額－継続的に有価証券売却益がある場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/07.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/07/08",
+    "kind": "qa",
+    "number": "6",
+    "title": "1株当たりの利益金額－外国子会社等から剰余金の配当等がある場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/08.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/07/09",
+    "kind": "qa",
+    "number": "7",
+    "title": "1株当たりの利益金額－譲渡損益調整資産の譲渡等があった場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/09.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/07/10",
+    "kind": "qa",
+    "number": "8",
+    "title": "1株当たりの純資産価額－寄附修正により利益積立金額が変動する場合の調整",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/10.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/07/11",
+    "kind": "qa",
+    "number": "9",
+    "title": "1株当たりの配当金額－自己株式の取得によるみなし配当の金額がある場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/11.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/07/12",
+    "kind": "qa",
+    "number": "10",
+    "title": "1株当たりの利益金額－みなし配当の金額がある場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/12.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/07/13",
+    "kind": "qa",
+    "number": "11",
+    "title": "1株当たりの配当金額－現物分配により資産の移転をした場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/13.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/07/14",
+    "kind": "qa",
+    "number": "12",
+    "title": "1株当たりの利益金額－適格現物分配により資産の移転を受けた場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/14.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/07/15",
+    "kind": "qa",
+    "number": "13",
+    "title": "1株当たりの利益金額－グループ通算制度における損益通算等の適用がある場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/15.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/08/03",
+    "kind": "qa",
+    "number": "1",
+    "title": "売買目的で保有する有価証券の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/08/06",
+    "kind": "qa",
+    "number": "2",
+    "title": "匿名組合契約に係る権利の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/06.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/08/01",
+    "kind": "qa",
+    "number": "3",
+    "title": "評価会社が受け取った生命保険金の取扱い",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/08/05",
+    "kind": "qa",
+    "number": "4",
+    "title": "金利スワップ（デリバティブ）の純資産価額計算上の取扱い",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/05.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/08/02",
+    "kind": "qa",
+    "number": "5",
+    "title": "欠損法人の負債に計上する保険差益に対応する法人税額等",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/08/04",
+    "kind": "qa",
+    "number": "6",
+    "title": "評価会社が支払った弔慰金の取扱い",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/09/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "株式の割当てを受ける権利等が発生している場合の価額修正の要否",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/09/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/16/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "不動産販売会社がたな卸資産として所有する土地等の取扱い",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/16/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/10/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "判定の基礎となる「株式等」の範囲",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/10/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/10/02",
+    "kind": "qa",
+    "number": "2",
+    "title": "受取配当金等収受割合が負数となる場合の計算方法",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/10/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/11/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "「比準要素数1の会社」の判定の際の端数処理",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/11/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/12/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "長期間清算中の会社",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/12/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/17/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "種類株式の評価（その1）－上場会社が発行した利益による消却が予定されている非上場株式の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/17/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/17/02",
+    "kind": "qa",
+    "number": "2",
+    "title": "種類株式の評価（その2）－上場会社が発行した普通株式に転換が予定されている非上場株式の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/17/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/13/02",
+    "kind": "qa",
+    "number": "1",
+    "title": "医療法人の出資を類似業種比準方式により評価する場合の業種目の判定等",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/13/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/13/01",
+    "kind": "qa",
+    "number": "2",
+    "title": "信用金庫等の出資の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/13/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/13/03",
+    "kind": "qa",
+    "number": "3",
+    "title": "持分会社の退社時の出資の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/13/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/13/04",
+    "kind": "qa",
+    "number": "4",
+    "title": "企業組合の定款に特別の定めがある場合の出資の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/13/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/14/01",
+    "kind": "qa",
+    "number": "1",
+    "title": "外国の証券取引所に上場されている株式の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/14/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/15/15",
+    "kind": "qa",
+    "number": "1",
+    "title": "償却費の額の合計額の計算",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/15.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/15/17",
+    "kind": "qa",
+    "number": "2",
+    "title": "電話加入権の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/17.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/15/16",
+    "kind": "qa",
+    "number": "3",
+    "title": "源泉徴収されるべき所得税の額に相当する金額（復興特別所得税の取扱い）",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/16.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/15/06",
+    "kind": "qa",
+    "number": "4",
+    "title": "個人向け国債の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/06.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/15/07",
+    "kind": "qa",
+    "number": "5",
+    "title": "EB債（他社株転換債）の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/07.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/15/08",
+    "kind": "qa",
+    "number": "6",
+    "title": "ディスカウント債の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/08.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/15/09",
+    "kind": "qa",
+    "number": "7",
+    "title": "不動産所有権付リゾート会員権の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/09.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/15/01",
+    "kind": "qa",
+    "number": "8",
+    "title": "国外財産の評価－取引金融機関の為替相場(1)",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/01.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/15/02",
+    "kind": "qa",
+    "number": "9",
+    "title": "国外財産の評価－取引金融機関の為替相場(2)",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/02.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/15/03",
+    "kind": "qa",
+    "number": "10",
+    "title": "国外財産の評価－取得価額等を基に評価することについて課税上弊害がある場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/03.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/15/04",
+    "kind": "qa",
+    "number": "11",
+    "title": "国外財産の評価－国外で相続税に相当する税が課せられた場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/04.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/15/10",
+    "kind": "qa",
+    "number": "12",
+    "title": "国外財産の評価-土地の場合",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/10.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/15/12",
+    "kind": "qa",
+    "number": "13",
+    "title": "国外財産の評価-取引相場のない株式の場合(1)",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/12.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/15/14",
+    "kind": "qa",
+    "number": "14",
+    "title": "国外財産の評価-取引相場のない株式の場合(2)",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/14.htm"
+   },
+   {
+    "id": "shitsugi:law/shitsugi/hyoka/15/05",
+    "kind": "qa",
+    "number": "15",
+    "title": "外貨（現金）の評価",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/05.htm"
+   },
+   {
+    "id": "kobetsu:law/tsutatsu/kobetsu/hyoka/r08/2606/index",
+    "kind": "kobetsu",
+    "number": "",
+    "title": "令和8年分の類似業種比準価額計算上の業種目及び業種目別株価等について（法令解釈通達）",
+    "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/index.htm"
+   }
+  ],
+  "bunruiChanged": false
+ }
+]
