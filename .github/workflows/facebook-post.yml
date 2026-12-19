@@ -29,7 +29,7 @@ on:
         default: ""
 
 permissions:
-  contents: read
+  contents: write # 投稿した本文を posts/ に保存するため
   actions: read # 今日すでに投稿したかを実行ログで確かめるため
 
 concurrency:
@@ -82,6 +82,32 @@ jobs:
           DATE: ${{ inputs.date }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          # 投稿できたときに本文を書き出す先（次の手順で posts/ に保存する）
+          POST_RECORD: ${{ runner.temp }}/posted.json
+
+      - name: Save the posted message for the homepage
+        # 投稿できた日だけ、本文を posts/日付.json として main に残す（ホームページの「税の豆知識」欄が読む）。
+        # 残せなくても Facebook への投稿は済んでいるので、失敗にはしない
+        if: steps.guard.outputs.skip != 'true' && inputs.dry_run != true
+        continue-on-error: true
+        run: |
+          REC="$RUNNER_TEMP/posted.json"
+          [ -f "$REC" ] || { echo "今回は投稿していないので、保存するものはありません"; exit 0; }
+          DATE=$(jq -r .date "$REC")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin main
+          git checkout -q -B fb-record FETCH_HEAD
+          mkdir -p posts
+          cp "$REC" "posts/$DATE.json"
+          git add "posts/$DATE.json"
+          git diff --cached --quiet && { echo "posts/$DATE.json は保存済みです"; exit 0; }
+          git commit -q -m "Facebook 投稿の記録：$DATE"
+          for i in 1 2 3; do
+            git push -q origin HEAD:main && { echo "保存しました：posts/$DATE.json"; exit 0; }
+            sleep 5; git fetch -q origin main && git rebase -q FETCH_HEAD || true
+          done
+          echo "posts/$DATE.json を main に残せませんでした"; exit 1
 
       - name: 画像を保存する
         if: always() && steps.guard.outputs.skip != 'true'
