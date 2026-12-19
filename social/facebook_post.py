@@ -7,6 +7,8 @@
     FB_PAGE_ID           : 投稿先のFacebookページID
     FB_PAGE_ACCESS_TOKEN : ページアクセストークン（pages_manage_posts 権限）
     FB_GRAPH_VERSION     : Graph APIのバージョン（任意。既定 v23.0）
+    POST_RECORD          : 投稿できたときに、日付・見出し・本文・投稿IDを書き出すJSONファイル（任意。
+                           ホームページの「税の豆知識」欄に載せるため。試しのときは書き出さない）
 
 投稿するのは、辞書タブの「事業承継」「相続税」「贈与税」「財産評価」の各テーマ（説明・表・関係する通達と記事）。
 テーマは日付（日本時間）から決まり、4つのタブを順に巡るので、約4か月で全テーマを一巡する。
@@ -243,7 +245,8 @@ def main():
     args = ap.parse_args()
 
     data = load_data()
-    entry = pick(data, parse_date(args.date))
+    day = parse_date(args.date)
+    entry = pick(data, day)
     message = build_message(data, entry)
 
     image = args.image
@@ -263,6 +266,24 @@ def main():
     token = resolve_token(page_id, token, version)
     result = post(page_id, token, message, version, image)
     print("posted: " + str(result.get("post_id") or result.get("id")) + "（" + entry["topic"]["name"] + ("・写真付き" if image else "") + "）")
+    write_record(os.environ.get("POST_RECORD", ""), {
+        "date": day.isoformat(),
+        "tax": "inheritance",
+        "title": entry["topic"]["name"],
+        "message": message,
+        "post_id": str(result.get("post_id") or result.get("id") or ""),
+        "posted_at": datetime.now(JST).isoformat(timespec="seconds"),
+    })
+
+
+def write_record(path, record):
+    """投稿した内容をファイルに書き出す（ホームページの「税の豆知識」欄用）。失敗しても投稿は済んでいるので止めない。"""
+    if not path:
+        return
+    try:
+        Path(path).write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    except OSError as e:
+        print("投稿の記録を書き出せませんでした：" + str(e), file=sys.stderr)
 
 
 if __name__ == "__main__":

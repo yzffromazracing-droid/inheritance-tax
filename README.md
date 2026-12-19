@@ -127,6 +127,8 @@ python3 -m unittest discover -s social
 
 辞書は `#sub=zaisan&cls=hyoka_hayami&t=2` のような URL（`t` は区分の中のテーマの番号）で、そのテーマを開けます。
 
+投稿できた日は、投稿した本文（日付・見出し・本文・投稿ID）を `posts/日付.json` として main に保存します（投稿の仕組みの最後の手順。スクリプトは環境変数 `POST_RECORD` のファイルに書き出す）。運営者のホームページ（azuma-tax-account-cyberoffice）の「税の豆知識」欄が、これを読んで載せます。保存に失敗しても投稿は済んでいるので、実行は失敗にしません。
+
 ## データ形式
 
 `docs/data/dictionary.json`
