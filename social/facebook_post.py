@@ -23,6 +23,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs/data/dictionary.json"
 EASY = Path(__file__).resolve().parent / "easy.json"  # テーマごとのやさしい説明とポイント
+# 投稿の最後に載せる、投稿者のホームページ（環境変数 HOMEPAGE_URL で変えられる。空にすると載せない）
+DEFAULT_HOMEPAGE_URL = "https://yzffromazracing-droid.github.io/azuma-tax-account-cyberoffice/"
 JST = timezone(timedelta(hours=9))
 
 TAB_ORDER = ["shoukei", "sozoku", "zoyo", "zaisan"]
@@ -166,6 +168,9 @@ def build_message(data, entry, easy=None):
         for link in links[:2]:
             lines.append("・" + link["title"] + " " + link["url"])
 
+    homepage = os.environ.get("HOMEPAGE_URL", DEFAULT_HOMEPAGE_URL)
+    if homepage:
+        lines += ["", "▶ ホームページ", homepage]
     lines += ["", " ".join(HASHTAGS[entry["tab"]] + ["#税務"])]
     return "\n".join(lines)
 
