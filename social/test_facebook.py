@@ -46,7 +46,6 @@ class MessageTest(unittest.TestCase):
         for t in fp.topics(DATA):
             msg = fp.build_message(DATA, t)
             self.assertIn("【今日の相続税区分】" + t["topic"]["name"], msg)
-            self.assertNotIn("github.io", msg)
             self.assertNotIn("#sub=", msg)
             self.assertIn(fp.HASHTAGS[t["tab"]][0], msg)
             self.assertLess(len(msg), 5000)
@@ -60,6 +59,11 @@ class MessageTest(unittest.TestCase):
             msg = fp.build_message(DATA, t, easy)
             self.assertIn("◆ ひとことで言うと\n" + e["easy"], msg)
             self.assertIn("◆ くわしく\n" + t["topic"]["desc"], msg)
+
+    def test_homepage_in_message(self):
+        t = fp.topics(DATA)[0]
+        msg = fp.build_message(DATA, t)
+        self.assertIn("▶ HPアドレス\n" + fp.DEFAULT_HOMEPAGE_URL + "\n\n#", msg)
 
     def test_figure_in_message(self):
         t = next(x for x in fp.topics(DATA) if x["topic"]["name"] == "相続税の計算の流れ（全体像）")
