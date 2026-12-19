@@ -63,7 +63,7 @@ class MessageTest(unittest.TestCase):
     def test_homepage_in_message(self):
         t = fp.topics(DATA)[0]
         msg = fp.build_message(DATA, t)
-        self.assertIn("▶ ホームページ\n" + fp.DEFAULT_HOMEPAGE_URL + "\n\n#", msg)
+        self.assertIn("▶ HPアドレス\n" + fp.DEFAULT_HOMEPAGE_URL + "\n\n#", msg)
 
     def test_figure_in_message(self):
         t = next(x for x in fp.topics(DATA) if x["topic"]["name"] == "相続税の計算の流れ（全体像）")

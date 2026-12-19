@@ -170,7 +170,7 @@ def build_message(data, entry, easy=None):
 
     homepage = os.environ.get("HOMEPAGE_URL", DEFAULT_HOMEPAGE_URL)
     if homepage:
-        lines += ["", "▶ ホームページ", homepage]
+        lines += ["", "▶ HPアドレス", homepage]
     lines += ["", " ".join(HASHTAGS[entry["tab"]] + ["#税務"])]
     return "\n".join(lines)
 
