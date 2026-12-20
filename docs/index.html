@@ -6,7 +6,7 @@
   <title>相続税区分辞書</title>
   <meta name="claude:viewport-fit-sides" content="cover">
   <meta name="description" content="相続税・贈与税・財産評価の法令（相続税法・施行令・施行規則）・通達・タックスアンサー・質疑応答事例・文書回答事例をキーワードと区分で調べられる辞書">
-  <link rel="stylesheet" href="style.css?v=20261203">
+  <link rel="stylesheet" href="style.css?v=20261220">
 </head>
 <body>
   <header class="site-header">
@@ -16,6 +16,7 @@
     </div>
     <nav class="tabs" role="tablist">
       <button class="tab is-active" role="tab" data-tab="dict" aria-selected="true">辞書</button>
+      <button class="tab" role="tab" data-tab="kaisei" aria-selected="false">税制改正</button>
       <button class="tab" role="tab" data-tab="law" aria-selected="false">法令</button>
       <button class="tab" role="tab" data-tab="tsu" aria-selected="false">通達</button>
       <button class="tab" role="tab" data-tab="nta" aria-selected="false">国税庁の記事</button>
@@ -106,6 +107,23 @@
       <ul id="zaisan-results" class="results"></ul>
       <p class="source">出典：国税庁ホームページ（財産評価基本通達・相続税法基本通達・個別通達・タックスアンサー・質疑応答事例・文書回答事例）　取得日：<span class="fetched"></span><br>相続税・贈与税に共通する財産の評価（評価の原則、土地・家屋、株式・出資、その他の財産）をまとめています。区分を選ぶと、テーマごとの説明と、関係する通達・記事のタイトルを一覧にします。スペース区切りで複数語を指定でき、「-語」で除外できます。ひらがな・カタカナの読みでも検索できます。</p>
       </div>
+    </section>
+
+    <!-- 税制改正（税制改正大綱のうち相続税・贈与税） -->
+    <section id="tab-kaisei" class="panel" role="tabpanel" hidden>
+      <div class="search-box" hidden>
+        <input id="kaisei-q" type="search" placeholder="例：事業承継、住宅取得等資金、令和10年" autocomplete="off" aria-label="税制改正の項目を検索">
+      </div>
+      <div class="class-intro kaisei-intro">
+        <h2 id="kaisei-title" class="class-title">税制改正</h2>
+        <p id="kaisei-note" class="class-desc"></p>
+        <p id="kaisei-source" class="class-note"></p>
+      </div>
+      <div class="filters">
+        <div id="kaisei-filters" class="chips" aria-label="税目で絞り込み"></div>
+      </div>
+      <p id="kaisei-count" class="count"></p>
+      <ul id="kaisei-list" class="results"></ul>
     </section>
 
     <!-- 法令（e-Gov法令検索） -->
@@ -262,6 +280,6 @@
   </footer>
 
   <!-- app.js・style.css を変えたら ?v= の日付も変える（ブラウザが古いファイルを使い続けないように） -->
-  <script src="app.js?v=20261203"></script>
+  <script src="app.js?v=20261220"></script>
 </body>
 </html>
