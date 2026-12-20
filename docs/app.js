@@ -17,7 +17,7 @@
   };
   var TSUTATSU = { kihon: true, hyoka: true, so: true, kobetsu: true };
   var LAW = { hou: true, rei: true, ki: true };
-  var TABS = ["dict", "law", "tsu", "nta"];
+  var TABS = ["dict", "kaisei", "law", "tsu", "nta"];
   var DICT_TABS = ["shoukei", "sozoku", "zoyo", "zaisan"];
   // サブタブのあるタブ（先頭が既定）
   var SUBS = { dict: ["all", "shoukei", "sozoku", "zoyo", "zaisan"], law: ["hou", "rei", "ki"], tsu: ["kihon", "hyoka", "so", "kobetsu"], nta: ["ta", "qa", "bk"] };
@@ -1249,9 +1249,72 @@
     syncSearch();
     applyFocus();
     applyTopicLink();
+    getJSON("data/kaisei.json").then(renderKaisei, function () {
+      $("kaisei-list").appendChild(el("li", { class: "empty" }, [el("p", { text: "税制改正の情報を読み込めませんでした。" })]));
+    });
     getJSON("data/updates.json").then(renderUpdates, function () {
       // 更新記録がまだない（初回の取得から変更がない）ときは何も出さない
     });
+  }
+
+  // 税制改正タブ：税制改正大綱のうち相続税・贈与税の項目（data/kaisei.json）
+  function renderKaisei(k) {
+    $("kaisei-title").textContent = k.title + (k.status ? "（" + k.status + "）" : "");
+    $("kaisei-note").textContent = k.note;
+    var src = $("kaisei-source");
+    src.textContent = "";
+    src.appendChild(document.createTextNode("出典："));
+    src.appendChild(el("a", { href: k.sourceUrl, target: "_blank", rel: "noopener", text: k.source + "（PDF）" }));
+    if (k.sourcePage) {
+      src.appendChild(document.createTextNode("・"));
+      src.appendChild(el("a", { href: k.sourcePage, target: "_blank", rel: "noopener", text: "掲載ページ" }));
+    }
+    var filter = "";
+    var chips = $("kaisei-filters");
+    ["", "相続税", "贈与税"].forEach(function (t) {
+      var b = el("button", { class: "chip" + (t ? "" : " is-active"), type: "button", text: t || "すべて" });
+      b.addEventListener("click", function () {
+        filter = t;
+        Array.prototype.forEach.call(chips.children, function (c) {
+          c.classList.toggle("is-active", c === b);
+        });
+        draw();
+      });
+      chips.appendChild(b);
+    });
+    var q = $("kaisei-q");
+    q.addEventListener("input", draw);
+    function draw() {
+      var ul = $("kaisei-list");
+      ul.textContent = "";
+      var query = parseQuery(q.value);
+      var shown = k.items.filter(function (it) {
+        if (filter && it.taxes.indexOf(filter) === -1) return false;
+        var n = norm([it.title, it.summary, it.applies, it.taxes.join(" "), it.kind].concat(it.points).join("\n"));
+        if (query.exc.some(function (x) { return n.indexOf(x) !== -1; })) return false;
+        return query.inc.every(function (g) {
+          return g.some(function (x) { return n.indexOf(x) !== -1; });
+        });
+      });
+      var terms = query.inc.map(function (g) { return g[0]; });
+      $("kaisei-count").textContent = shown.length + " 項目";
+      shown.forEach(function (it) {
+        ul.appendChild(el("li", { class: "topic-card kaisei-card" }, [
+          el("div", { class: "kaisei-tags" }, [el("span", { class: "badge badge-kaisei-kind", text: it.kind })].concat(it.taxes.map(function (t) {
+            return el("span", { class: "badge badge-kaisei-tax", text: t });
+          }))),
+          el("h3", { class: "topic-title", html: highlight(it.title, terms) }),
+          el("p", { class: "topic-desc", html: highlight(it.summary, terms) }),
+          el("ul", { class: "kaisei-points" }, it.points.map(function (pt) {
+            return el("li", { html: highlight(pt, terms) });
+          })),
+          el("p", { class: "kaisei-meta" }, [el("strong", { text: "適用：" }), document.createTextNode(it.applies)]),
+          el("p", { class: "kaisei-meta" }, [el("strong", { text: "大綱：" }), document.createTextNode(it.pages)]),
+        ]));
+      });
+      if (!shown.length) ul.appendChild(el("li", { class: "empty" }, [el("p", { text: "該当する項目が見つかりませんでした。" })]));
+    }
+    draw();
   }
 
   // 辞書タブの「更新履歴」：月次更新で追加・削除・更新された項目（直近の記録から順に）

@@ -596,3 +596,14 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 @media (max-width: 480px) {
   .subtab { white-space: normal; min-width: 0; line-height: 1.3; }
 }
+
+/* 税制改正タブ */
+.kaisei-intro { margin-bottom: 10px; }
+.kaisei-card { margin-bottom: 10px; }
+.kaisei-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+.badge-kaisei-kind { color: var(--on-accent); background: var(--accent); }
+.badge-kaisei-tax { color: var(--k10); background: var(--k10-bg); }
+.kaisei-points { margin: 4px 0 8px; padding-left: 1.2em; font-size: 0.9rem; }
+.kaisei-points li { margin: 3px 0; }
+.kaisei-meta { margin: 2px 0; font-size: 0.85rem; color: var(--muted); }
+.kaisei-meta strong { color: var(--text); }
