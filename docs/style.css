@@ -607,3 +607,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .kaisei-points li { margin: 3px 0; }
 .kaisei-meta { margin: 2px 0; font-size: 0.85rem; color: var(--muted); }
 .kaisei-meta strong { color: var(--text); }
+
+/* 法令タブはサブタブが6つあるので、狭い画面では3つずつ2段に並べる */
+#tab-law .subtabs { flex-wrap: wrap; }
+#tab-law .subtab { flex: 1 1 30%; }

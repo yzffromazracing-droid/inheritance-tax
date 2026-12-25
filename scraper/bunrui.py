@@ -14,6 +14,7 @@
     n : タックスアンサーのコード番号の一覧
 desc はこの辞書による概要（根拠条文を付記）。
 """
+import json
 import re
 
 TSU = ("kihon", "hyoka", "so", "kobetsu")
@@ -1413,21 +1414,76 @@ LAW_TOPICS = {
     ("zaisan", "hyoka_sosoku", "相続税法に定める評価（法定評価）"): ["第23条", "第24条", "第25条", "第26条"],
 }
 
+# 措置法通達に対応する通達がない租税特別措置法の条を、関係するテーマに割り当てる
+SHO_TOPICS = {
+    ("sozoku", "s_hika", "国等に対する相続財産の贈与"): ["第70条"],
+    ("sozoku", "s_shinkoku", "申告書の提出"): ["第69条の8"],
+    ("sozoku", "s_shinkoku", "期限後申告・修正申告・更正の請求の特則"): ["第69条の3"],
+    ("sozoku", "s_ennou", "延納"): ["第70条の8の2", "第70条の9", "第70条の10", "第70条の11"],
+    ("zoyo", "z_zeiritsu", "暦年課税の基礎控除（110万円）"): ["第70条の2の4"],
+    ("zoyo", "z_seisan", "贈与税額の計算（基礎控除・特別控除）"): ["第70条の3の2"],
+    ("zoyo", "z_seisan", "土地・建物が災害で被害を受けた場合の特例"): ["第70条の3の3"],
+    ("zoyo", "z_yuyo", "医療法人の持分に係る経済的利益"): ["第70条の7の14"],
+    ("zoyo", "z_shinkoku", "申告と納税"): ["第69条の8", "第70条の8"],
+}
+
 
 def _add_law_topic_rules():
-    for (tab, cls_key, name), arts in LAW_TOPICS.items():
-        cls = next(c for c in TABS[tab]["classes"] if c["key"] == cls_key)
-        topic = next(t for t in cls["topics"] if t["name"] == name)
-        topic.setdefault("rules", []).append({"k": "hou", "n": arts})
+    for kind, table in (("hou", LAW_TOPICS), ("sho", SHO_TOPICS)):
+        for (tab, cls_key, name), arts in table.items():
+            cls = next(c for c in TABS[tab]["classes"] if c["key"] == cls_key)
+            topic = next(t for t in cls["topics"] if t["name"] == name)
+            topic.setdefault("rules", []).append({"k": kind, "n": arts})
 
 
 _add_law_topic_rules()
 
-def _law_article_paths(item):
+# 措置法施行令・施行規則の条は、同じ見出しの租税特別措置法の条と同じ区分にする。
+# 見出しが違うときは、条文で最初に引いている租税特別措置法の条（「法第七十条の二第一項」など）の区分にする
+_SHO_BY_TITLE = {}
+_SHO_BY_ART = {}
+_KANJI = {"〇": 0, "一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}
+
+
+def _kanji_num(t):
+    total = cur = 0
+    for c in t:
+        unit = {"十": 10, "百": 100, "千": 1000}.get(c)
+        if unit:
+            total += (cur or 1) * unit
+            cur = 0
+        else:
+            cur = cur * 10 + _KANJI[c]
+    return total + cur
+
+
+def _sho_article_ref(item):
+    text = re.sub(r"<[^>]+>", "", item.get("html", ""))
+    n = "[〇一二三四五六七八九十百千]+"
+    for m in re.finditer(rf"(?<![\u4e00-\u9fff々ァ-ヶー])法第({n})条((?:の{n})*)", text):
+        return "_".join([str(_kanji_num(m.group(1)))] + [str(_kanji_num(x)) for x in m.group(2).split("の")[1:]])
+    return ""
+
+
+def classify_laws(items):
+    """法令の項目のうち租税特別措置法の条から「見出し→区分」を作る（classify の前に呼ぶ）。"""
+    _SHO_BY_TITLE.clear()
+    _SHO_BY_ART.clear()
+    for it in items:
+        if it["kind"] == "sho":
+            tags = classify(it)
+            if tags:
+                _SHO_BY_ART[it["id"].split("#")[-1]] = tags
+                if it.get("title"):
+                    _SHO_BY_TITLE.setdefault(it["title"], tags)
+
+def _law_article_paths(item, so=False):
     """相続税法の条（id の末尾が "15_2" など）を、相続税法基本通達の目次と同じ
     「第15条の2《見出し》関係」「第15条の2関係」の形にする。"""
     head, *rest = item["id"].split("#")[-1].split("_")
     art = "第" + head + "条" + "".join("の" + r for r in rest)
+    if so:
+        return ["措置法" + art + "((" + item.get("title", "") + "))関係", "措置法" + art + "関係"]
     return [art + "《" + item.get("title", "") + "》関係", art + "関係"]
 
 
@@ -1437,6 +1493,9 @@ def _match(rule, item, paths):
     # 相続税法の条は、同じ条を扱う相続税法基本通達の規則（条の番号で決めるもの）で区分する
     if kinds and item["kind"] == "hou" and "kihon" in kinds and "p" in rule and not ("n" in rule or "t" in rule):
         return any(re.search(rule["p"], x) for x in _law_article_paths(item))
+    # 租税特別措置法の条は、同じ条を扱う措置法通達の規則（「措置法第69条の4((…))関係」）で区分する
+    if kinds and item["kind"] == "sho" and "so" in kinds and "p" in rule and not ("n" in rule or "t" in rule):
+        return any(re.search(rule["p"], x) for x in _law_article_paths(item, so=True))
     if kinds and item["kind"] not in kinds:
         return False
     if "n" in rule and re.sub(r"[－−‐]", "-", item["number"].replace("No.", "")) not in rule["n"]:
@@ -1449,7 +1508,11 @@ def _match(rule, item, paths):
 
 
 def classify(item) -> dict:
-    """{タブ: {区分key: テーマ名}} を返す。"""
+    """{タブ: {区分key: テーマ名}} を返す。
+    措置法施行令・施行規則の条は、先に classify_laws で作った「見出し→区分」を使う。"""
+    if item["kind"] in ("shorei", "shoki"):
+        tags = _SHO_BY_TITLE.get(item.get("title", "")) or _SHO_BY_ART.get(_sho_article_ref(item), {})
+        return json.loads(json.dumps(tags))
     paths = [" > ".join([item["source"]] + c) for c in [item["category"]] + item.get("altCategories", [])]
     out = {}
     for tab, spec in TABS.items():

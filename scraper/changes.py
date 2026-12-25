@@ -7,9 +7,10 @@ KIND_LABEL = {
     "kihon": "相続税法基本通達", "hyoka": "財産評価基本通達", "so": "措置法通達", "kobetsu": "個別通達",
     "ta": "タックスアンサー", "qa": "質疑応答事例", "bk": "文書回答事例",
     "hou": "相続税法", "rei": "相続税法施行令", "ki": "相続税法施行規則",
+    "sho": "租税特別措置法", "shorei": "租税特別措置法施行令", "shoki": "租税特別措置法施行規則",
 }
 # 法令の条は区分に割り当てなくても法令タブに出るので、「割り当てられなかった項目」には数えない
-LAW_KINDS = ("hou", "rei", "ki")
+LAW_KINDS = ("hou", "rei", "ki", "sho", "shorei", "shoki")
 
 
 def compare(old_items, new_items) -> dict:
