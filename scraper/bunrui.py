@@ -1399,9 +1399,45 @@ TABS = {
 }
 
 
+# 相続税法基本通達に対応する通達がない条を、関係するテーマに割り当てる（{(タブ, 区分key, テーマ名): [条, …]}）
+LAW_TOPICS = {
+    ("sozoku", "s_keisan", "各人の課税価格"): ["第11条"],
+    ("sozoku", "s_shinkoku", "申告書の提出"): ["第29条", "第33条", "第62条"],
+    ("sozoku", "s_kasan", "相続時精算課税適用財産の加算と精算"): ["第33条の2"],
+    ("sozoku", "s_gimu", "特定の一般社団法人等に対する課税"): ["第65条", "第66条"],
+    ("zoyo", "z_gimu", "納税義務者の区分と住所の判定"): ["第1条の4"],
+    ("zoyo", "z_keisan", "課税価格と基礎控除"): ["第21条"],
+    ("zoyo", "z_zeiritsu", "暦年課税の基礎控除（110万円）"): ["第21条の5"],
+    ("zoyo", "z_shinkoku", "申告と納税"): ["第28条", "第33条", "第37条"],
+    ("zaisan", "hyoka_sosoku", "時価の意義と評価の原則"): ["第22条", "第26条の2"],
+    ("zaisan", "hyoka_sosoku", "相続税法に定める評価（法定評価）"): ["第23条", "第24条", "第25条", "第26条"],
+}
+
+
+def _add_law_topic_rules():
+    for (tab, cls_key, name), arts in LAW_TOPICS.items():
+        cls = next(c for c in TABS[tab]["classes"] if c["key"] == cls_key)
+        topic = next(t for t in cls["topics"] if t["name"] == name)
+        topic.setdefault("rules", []).append({"k": "hou", "n": arts})
+
+
+_add_law_topic_rules()
+
+def _law_article_paths(item):
+    """相続税法の条（id の末尾が "15_2" など）を、相続税法基本通達の目次と同じ
+    「第15条の2《見出し》関係」「第15条の2関係」の形にする。"""
+    head, *rest = item["id"].split("#")[-1].split("_")
+    art = "第" + head + "条" + "".join("の" + r for r in rest)
+    return [art + "《" + item.get("title", "") + "》関係", art + "関係"]
+
+
 def _match(rule, item, paths):
     kinds = rule.get("k")
-    if kinds and item["kind"] not in ((kinds,) if isinstance(kinds, str) else kinds):
+    kinds = (kinds,) if isinstance(kinds, str) else kinds
+    # 相続税法の条は、同じ条を扱う相続税法基本通達の規則（条の番号で決めるもの）で区分する
+    if kinds and item["kind"] == "hou" and "kihon" in kinds and "p" in rule and not ("n" in rule or "t" in rule):
+        return any(re.search(rule["p"], x) for x in _law_article_paths(item))
+    if kinds and item["kind"] not in kinds:
         return False
     if "n" in rule and re.sub(r"[－−‐]", "-", item["number"].replace("No.", "")) not in rule["n"]:
         return False
