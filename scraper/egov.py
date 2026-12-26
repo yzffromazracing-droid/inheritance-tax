@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""e-Gov 法令API（v2）から相続税法・相続税法施行令・相続税法施行規則を取得し、条ごとの項目にする。
+"""e-Gov 法令API（v2）から相続税法・相続税法施行令・相続税法施行規則と、
+租税特別措置法・同施行令・同施行規則（相続税法の特例の章）を取得し、条ごとの項目にする。
 
     python3 scraper/egov.py [--merge docs/data/dictionary.json] [--cache .cache/egov]
 
@@ -18,11 +19,15 @@ from pathlib import Path
 API = "https://laws.e-gov.go.jp/api/2/law_data/{law_id}"
 PAGE = "https://laws.e-gov.go.jp/law/{law_id}"
 
-# (kind, 法令ID, 名称)
+# (kind, 法令ID, 名称, 載せる章（見出しに含む語。None なら本則の全部）)
 LAWS = [
-    ("hou", "325AC0000000073", "相続税法"),
-    ("rei", "325CO0000000071", "相続税法施行令"),
-    ("ki", "325M50000040017", "相続税法施行規則"),
+    ("hou", "325AC0000000073", "相続税法", None),
+    ("rei", "325CO0000000071", "相続税法施行令", None),
+    ("ki", "325M50000040017", "相続税法施行規則", None),
+    # 租税特別措置法・施行令・施行規則は「相続税法の特例」の章だけを載せる
+    ("sho", "332AC0000000026", "租税特別措置法", "相続税法の特例"),
+    ("shorei", "332CO0000000043", "租税特別措置法施行令", "相続税法の特例"),
+    ("shoki", "332M50000040015", "租税特別措置法施行規則", "相続税法の特例"),
 ]
 
 # 見出しを持つ階層（編・章・節・款・目）と、アンカーに使う略号
@@ -121,7 +126,7 @@ def render_block(node, depth, out):
         out.append(f'<p class="law-item indent{min(depth, 5)}">{esc(s)}</p>')
 
 
-def articles(law_full_text, kind, law_id, source):
+def articles(law_full_text, kind, law_id, source, chapter=None):
     body = child(law_full_text, "LawBody")
     main = child(body, "MainProvision")
     items = []
@@ -133,8 +138,11 @@ def articles(law_full_text, kind, law_id, source):
             if tag in LEVELS:
                 title = text(next((x for x in children(c) if x.get("tag", "").endswith("Title")), {})).strip()
                 n = c.get("attr", {}).get("Num", "")
+                # 章を限るときは、その章だけをたどる
+                if chapter and tag == "Chapter" and chapter not in title:
+                    continue
                 walk(c, path + [title] if title else path, anchor + [LEVELS[tag] + "_" + n])
-            elif tag == "Article":
+            elif tag == "Article" and not (chapter and not path):
                 items.append(article(c, path, anchor))
 
     def article(a, path, anchor):
@@ -194,18 +202,18 @@ def fetch(law_id, cache=None, retries=3):
 
 
 def laws(cache=None):
-    """3つの法令の条の項目と、法令ごとの情報（施行日など）を返す。"""
+    """法令の条の項目と、法令ごとの情報（施行日など）を返す。"""
     items, info = [], {}
-    for kind, law_id, name in LAWS:
+    for kind, law_id, name, chapter in LAWS:
         data = fetch(law_id, cache)
         rev = data.get("revision_info") or {}
         asof = rev.get("amendment_enforcement_date") or ""
-        arts = articles(data["law_full_text"], kind, law_id, name)
+        arts = articles(data["law_full_text"], kind, law_id, name, chapter)
         for a in arts:
             a["asof"] = asof
         items.extend(arts)
         info[kind] = {"name": name, "lawId": law_id, "lawNum": (data.get("law_info") or {}).get("law_num", ""),
-                      "asof": asof, "count": len(arts)}
+                      "asof": asof, "count": len(arts), "chapter": chapter or ""}
         print(f"  {name}: {len(arts)} 条（{asof} 施行の内容）", file=sys.stderr)
     return items, info
 
@@ -224,11 +232,12 @@ def main():
 
     p = Path(args.merge)
     data = json.loads(p.read_text(encoding="utf-8"))
-    kinds = {k for k, _, _ in LAWS}
+    kinds = {law[0] for law in LAWS}
     others = [i for i in data["items"] if i["kind"] not in kinds]
+    bunrui.classify_laws(items)
     for it in items:
         it["tags"] = bunrui.classify(it)
-    # 法令は辞書の先頭（相続税法→施行令→施行規則の順）に置く
+    # 法令は辞書の先頭（相続税法→施行令→施行規則→措置法…の順）に置く
     data["items"] = items + others
     data["count"] = len(data["items"])
     data["laws"] = info

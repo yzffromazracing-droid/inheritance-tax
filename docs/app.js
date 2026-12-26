@@ -14,13 +14,19 @@
     hou: { label: "相続税法", short: "相続税法" },
     rei: { label: "相続税法施行令", short: "施行令" },
     ki: { label: "相続税法施行規則", short: "施行規則" },
+    sho: { label: "租税特別措置法", short: "措置法" },
+    shorei: { label: "租税特別措置法施行令", short: "措置法施行令" },
+    shoki: { label: "租税特別措置法施行規則", short: "措置法施行規則" },
   };
   var TSUTATSU = { kihon: true, hyoka: true, so: true, kobetsu: true };
-  var LAW = { hou: true, rei: true, ki: true };
+  var LAW = { hou: true, rei: true, ki: true, sho: true, shorei: true, shoki: true };
+  // 法令の系統（相続税法系・措置法系）。「法」「令」「規則」の略は、表示中の項目の系統の法令を指す
+  var FAMILY = { hou: "so_", rei: "so_", ki: "so_", kihon: "so_", sho: "sho", shorei: "sho", shoki: "sho", so: "sho" };
+  var FAMILY_KIND = { so_: { 法: "hou", 令: "rei", 規則: "ki", 施行令: "rei", 施行規則: "ki" }, sho: { 法: "sho", 令: "shorei", 規則: "shoki", 施行令: "shorei", 施行規則: "shoki" } };
   var TABS = ["dict", "kaisei", "law", "tsu", "nta"];
   var DICT_TABS = ["shoukei", "sozoku", "zoyo", "zaisan"];
   // サブタブのあるタブ（先頭が既定）
-  var SUBS = { dict: ["all", "shoukei", "sozoku", "zoyo", "zaisan"], law: ["hou", "rei", "ki"], tsu: ["kihon", "hyoka", "so", "kobetsu"], nta: ["ta", "qa", "bk"] };
+  var SUBS = { dict: ["all", "shoukei", "sozoku", "zoyo", "zaisan"], law: ["hou", "rei", "ki", "sho", "shorei", "shoki"], tsu: ["kihon", "hyoka", "so", "kobetsu"], nta: ["ta", "qa", "bk"] };
   // 種別ごとの掲載先（タブ・サブタブ）
   var HOME = {
     kihon: { tab: "tsu", sub: "kihon" },
@@ -33,6 +39,9 @@
     hou: { tab: "law", sub: "hou" },
     rei: { tab: "law", sub: "rei" },
     ki: { tab: "law", sub: "ki" },
+    sho: { tab: "law", sub: "sho" },
+    shorei: { tab: "law", sub: "shorei" },
+    shoki: { tab: "law", sub: "shoki" },
   };
   var REF_PREVIEW = 8; // テーマで出典ごとに最初に表示する件数
   var INSTANCES = {};
@@ -42,7 +51,7 @@
   var BY_URL = {};
   var BY_NUM = {};
   var BY_LAW = {}; // { "hou|15_2": 相続税法第15条の2 }
-  var LAW_SEQ = { hou: [], rei: [], ki: [] }; // 法令ごとの条の並び（前条・次条を引くため）
+  var LAW_SEQ = { hou: [], rei: [], ki: [], sho: [], shorei: [], shoki: [] }; // 法令ごとの条の並び（前条・次条を引くため）
   var BUNRUI = {}; // { タブ: { 区分key: 区分 } }
   var TAB_LABEL = {}; // { タブ: 表示名 }
   var CLASS_ORDER = {}; // { タブ: [区分key, …] }
@@ -299,10 +308,12 @@
   var REF_RE = /(相基通|相続税法基本通達|評基通|財産評価基本通達|措通|措置法通達)\s*([0-9０-９][0-9０-９のー－\-・共]*[0-9０-９])/g;
 
   // 本文中の条文番号（「法第15条」「相続税法第19条の2」「第十五条」など）。前置きの法令名でどの法令の条かを決める
-  var LAW_REF_RE = /(相続税法施行規則|相続税法施行令|相続税法|施行規則|施行令|規則|法|令)?第([0-9０-９]+|[〇一二三四五六七八九十百千]+)条((?:の(?:[0-9０-９]+|[〇一二三四五六七八九十百千]+))*)/g;
-  var LAW_PREFIX = { 相続税法施行規則: "ki", 相続税法施行令: "rei", 相続税法: "hou", 施行規則: "ki", 規則: "ki", 施行令: "rei", 令: "rei", 法: "hou" };
-  // 「法」「令」「規則」を相続税法・施行令・施行規則の略として読む資料（相続税法基本通達は前文でそう定めている）
-  var SHORT_PREFIX_OK = { hou: true, rei: true, ki: true, kihon: true };
+  var LAW_REF_RE = /(租税特別措置法施行規則|租税特別措置法施行令|租税特別措置法|措置法施行規則|措置法施行令|措置法|相続税法施行規則|相続税法施行令|相続税法|施行規則|施行令|規則|法|令)?第([0-9０-９]+|[〇一二三四五六七八九十百千]+)条((?:の(?:[0-9０-９]+|[〇一二三四五六七八九十百千]+))*)/g;
+  var LAW_PREFIX = {
+    租税特別措置法施行規則: "shoki", 租税特別措置法施行令: "shorei", 租税特別措置法: "sho",
+    措置法施行規則: "shoki", 措置法施行令: "shorei", 措置法: "sho",
+    相続税法施行規則: "ki", 相続税法施行令: "rei", 相続税法: "hou",
+  };
   var KANJI_DIGIT = { "〇": 0, 一: 1, 二: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9 };
 
   // 「十五」→15、「百二十一」→121、「１５」→15
@@ -332,9 +343,9 @@
   }
 
   // 国税庁の記事の略記（「相法15、16」「相法11～20の2」「相令5の7」「相規1の2」）
-  var ABBR_RE = /(相法|相令|相規)\s*([0-9０-９]+(?:の[0-9０-９]+)*)([①-⑳]*)((?:\s*[、,～~]\s*[0-9０-９]+(?:の[0-9０-９]+)*[①-⑳]*)*)/g;
-  var ABBR_KIND = { 相法: "hou", 相令: "rei", 相規: "ki" };
-  var NAME_END_RE = /(相続税法施行規則|相続税法施行令|相続税法|施行規則|施行令|規則|法|令)$/;
+  var ABBR_RE = /(相法|相令|相規|措法|措令|措規)\s*([0-9０-９]+(?:の[0-9０-９]+)*)([①-⑳]*)((?:\s*[、,～~]\s*[0-9０-９]+(?:の[0-9０-９]+)*[①-⑳]*)*)/g;
+  var ABBR_KIND = { 相法: "hou", 相令: "rei", 相規: "ki", 措法: "sho", 措令: "shorei", 措規: "shoki" };
+  var NAME_END_RE = /(租税特別措置法施行規則|租税特別措置法施行令|租税特別措置法|相続税法施行規則|相続税法施行令|相続税法|施行規則|施行令|規則|法|令)$/;
 
   // 「19の2」→"19_2"
   function abbrNum(s) {
@@ -364,8 +375,12 @@
       }
       return "";
     }
-    if (/^相続税法/.test(name)) return LAW_PREFIX[name];
-    if (name) return SHORT_PREFIX_OK[a.type] && !partOfOtherName(ch) ? LAW_PREFIX[name] : "";
+    if (LAW_PREFIX[name]) {
+      // 「租税特別措置法」は他の法令名の一部にならないが、「措置法」は前の文字を確かめる（「租税特別措置法」の一部は上で読む）
+      return /^(租税特別|相続税法)/.test(name) || !partOfOtherName(ch) ? LAW_PREFIX[name] : "";
+    }
+    // 「法」「令」「規則」は、表示中の項目の系統の法令の略（相続税法基本通達・措置法通達は前文でそう定めている）
+    if (name) return FAMILY[a.type] && !partOfOtherName(ch) ? FAMILY_KIND[FAMILY[a.type]][name] || "" : "";
     // 法令の本文の「第十五条」「以下第六十四条まで」は同じ法令の条
     return LAW[a.type] && (!partOfOtherName(ch) || /以[下上]$/.test(before)) ? a.type : "";
   }
@@ -376,7 +391,7 @@
     var nodes = [];
     while (walker.nextNode()) {
       var n = walker.currentNode;
-      if (/第[0-9０-９〇一二三四五六七八九十百千]+条|相法|相令|相規|前条|次条/.test(n.nodeValue) && !n.parentNode.closest("a")) nodes.push(n);
+      if (/第[0-9０-９〇一二三四五六七八九十百千]+条|相法|相令|相規|措法|措令|措規|前条|次条/.test(n.nodeValue) && !n.parentNode.closest("a")) nodes.push(n);
     }
     nodes.forEach(function (node) {
       var s = node.nodeValue;
@@ -393,7 +408,7 @@
       while ((m = ABBR_RE.exec(s))) {
         var abbrKind = ABBR_KIND[m[1]];
         var first = BY_LAW[abbrKind + "|" + abbrNum(m[2])];
-        var head = m[0].match(/^(相法|相令|相規)\s*/)[0].length;
+        var head = m[0].match(/^(相法|相令|相規|措法|措令|措規)\s*/)[0].length;
         if (first && first !== a) refs.push({ start: m.index, end: m.index + head + m[2].length, target: first });
         // 「、16」「～20の2」のように続く番号も同じ法令の条
         var pos = m.index + head + m[2].length + m[3].length;
@@ -1238,6 +1253,9 @@
     setupDocTab("hou", { only: "hou", allLabel: "すべての章" });
     setupDocTab("rei", { only: "rei", allLabel: "すべての章" });
     setupDocTab("ki", { only: "ki", allLabel: "すべて" });
+    setupDocTab("sho", { only: "sho", allLabel: "すべて" });
+    setupDocTab("shorei", { only: "shorei", allLabel: "すべて" });
+    setupDocTab("shoki", { only: "shoki", allLabel: "すべて" });
     setupDocTab("kihon", { only: "kihon", allLabel: "すべての章" });
     setupDocTab("hyoka", { only: "hyoka", allLabel: "すべての章" });
     setupDocTab("so", { only: "so", allLabel: "すべての条" });

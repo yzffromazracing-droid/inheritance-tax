@@ -6,7 +6,7 @@
   <title>相続税区分辞書</title>
   <meta name="claude:viewport-fit-sides" content="cover">
   <meta name="description" content="相続税・贈与税・財産評価の法令（相続税法・施行令・施行規則）・通達・タックスアンサー・質疑応答事例・文書回答事例をキーワードと区分で調べられる辞書">
-  <link rel="stylesheet" href="style.css?v=20261220">
+  <link rel="stylesheet" href="style.css?v=20261226">
 </head>
 <body>
   <header class="site-header">
@@ -132,6 +132,9 @@
         <button class="subtab is-active" role="tab" data-sub="hou" aria-selected="true">相続税法</button>
         <button class="subtab" role="tab" data-sub="rei" aria-selected="false">相続税法施行令</button>
         <button class="subtab" role="tab" data-sub="ki" aria-selected="false">相続税法施行規則</button>
+        <button class="subtab" role="tab" data-sub="sho" aria-selected="false">措置法</button>
+        <button class="subtab" role="tab" data-sub="shorei" aria-selected="false">措置法施行令</button>
+        <button class="subtab" role="tab" data-sub="shoki" aria-selected="false">措置法施行規則</button>
       </nav>
 
       <div id="sub-hou" class="subpanel" role="tabpanel">
@@ -168,6 +171,42 @@
         <p id="ki-count" class="count"></p>
         <ul id="ki-results" class="results"></ul>
         <p class="source">出典：<a href="https://laws.e-gov.go.jp/law/325M50000040017" target="_blank" rel="noopener">相続税法施行規則</a>（e-Gov法令検索）　<span class="law-asof" data-kind="ki"></span><br>条の順に掲載しています（本則のみ。附則・別表・様式は掲載していません）。条を開くと条文を表示します。見出しのない条は、直前の条の見出しを表示しています。最新の内容は必ずリンク先の原文でご確認ください。</p>
+      </div>
+
+      <div id="sub-sho" class="subpanel" role="tabpanel" hidden>
+        <div class="search-box">
+          <input id="sho-q" type="search" placeholder="例：第69条の4、小規模宅地等、事業承継、住宅取得等資金" autocomplete="off" aria-label="租税特別措置法を検索">
+        </div>
+        <div class="filters">
+          <select id="sho-category-filter" class="select" aria-label="章で絞り込み"></select>
+        </div>
+        <p id="sho-count" class="count"></p>
+        <ul id="sho-results" class="results"></ul>
+        <p class="source">出典：<a href="https://laws.e-gov.go.jp/law/332AC0000000026" target="_blank" rel="noopener">租税特別措置法</a>（e-Gov法令検索）　<span class="law-asof" data-kind="sho"></span><br>相続税・贈与税にかかわる「第四章　相続税法の特例」の章だけを、条の順に掲載しています（本則のみ。附則は掲載していません）。条を開くと条文を表示します。見出しのない条は、直前の条の見出しを表示しています。最新の内容は必ずリンク先の原文でご確認ください。</p>
+      </div>
+
+      <div id="sub-shorei" class="subpanel" role="tabpanel" hidden>
+        <div class="search-box">
+          <input id="shorei-q" type="search" placeholder="例：第40条の2、特定居住用宅地等、特例経営承継受贈者" autocomplete="off" aria-label="租税特別措置法施行令を検索">
+        </div>
+        <div class="filters">
+          <select id="shorei-category-filter" class="select" aria-label="章で絞り込み"></select>
+        </div>
+        <p id="shorei-count" class="count"></p>
+        <ul id="shorei-results" class="results"></ul>
+        <p class="source">出典：<a href="https://laws.e-gov.go.jp/law/332CO0000000043" target="_blank" rel="noopener">租税特別措置法施行令</a>（e-Gov法令検索）　<span class="law-asof" data-kind="shorei"></span><br>相続税・贈与税にかかわる「第三章の二　相続税法の特例」の章だけを、条の順に掲載しています（本則のみ。附則は掲載していません）。条を開くと条文を表示します。見出しのない条は、直前の条の見出しを表示しています。最新の内容は必ずリンク先の原文でご確認ください。</p>
+      </div>
+
+      <div id="sub-shoki" class="subpanel" role="tabpanel" hidden>
+        <div class="search-box">
+          <input id="shoki-q" type="search" placeholder="例：第23条の2、添付書類、継続届出書" autocomplete="off" aria-label="租税特別措置法施行規則を検索">
+        </div>
+        <div class="filters">
+          <select id="shoki-category-filter" class="select" aria-label="章で絞り込み"></select>
+        </div>
+        <p id="shoki-count" class="count"></p>
+        <ul id="shoki-results" class="results"></ul>
+        <p class="source">出典：<a href="https://laws.e-gov.go.jp/law/332M50000040015" target="_blank" rel="noopener">租税特別措置法施行規則</a>（e-Gov法令検索）　<span class="law-asof" data-kind="shoki"></span><br>相続税・贈与税にかかわる「第四章　相続税法の特例」の章だけを、条の順に掲載しています（本則のみ。附則は掲載していません）。条を開くと条文を表示します。見出しのない条は、直前の条の見出しを表示しています。最新の内容は必ずリンク先の原文でご確認ください。</p>
       </div>
     </section>
 
@@ -280,6 +319,6 @@
   </footer>
 
   <!-- app.js・style.css を変えたら ?v= の日付も変える（ブラウザが古いファイルを使い続けないように） -->
-  <script src="app.js?v=20261220"></script>
+  <script src="app.js?v=20261226"></script>
 </body>
 </html>

@@ -674,6 +674,7 @@ def main():
     law_items, law_info = egov.laws(Path(args.cache).parent / "egov")
     items = law_items + items
 
+    bunrui.classify_laws(law_items)
     for it in items:
         it["tags"] = bunrui.classify(it)
         it.pop("text", None)  # 検索用の本文は画面側で html から作る
